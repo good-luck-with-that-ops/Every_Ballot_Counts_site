@@ -1,4 +1,19 @@
 # Newest first. wrong/right are short phrases; where links to the page corrected.
+- date: "2026-12-31"
+  where: "CF-01"
+  file: CF-01
+  wrong: "said Kirsten Davies was acting National Cyber Director"
+  right: "Jay Clayton has been acting in that job since Nov 22, while her nomination was pending."
+- date: "2026-12-31"
+  where: "CF-01"
+  file: CF-01
+  wrong: "said in one entry that the Texas hand-count suit continues"
+  right: "A judge dismissed it on Nov 24."
+- date: "2026-12-31"
+  where: "CF-02"
+  file: CF-02
+  wrong: "said HUD would run every assisted tenant through SAVE from Dec 14"
+  right: "A federal judge postponed that rule on Dec 11, three days before it was to start."
 - date: "2026-11-17"
   where: "People map: Sam Corcos, Varvara Russkova Corcos and Greg Hogan"
   url: "https://everyballotcounts.io/record/people/"

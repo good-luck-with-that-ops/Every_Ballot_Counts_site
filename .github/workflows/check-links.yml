@@ -1,0 +1,31 @@
+# Sundays: checks that each government source is still up and that its PDFs haven't been swapped. Same on/off switch.
+name: Check the sources
+
+on:
+  schedule:
+    - cron: "41 10 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: vars.ARCHIVE_ON == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/check_links.py
+      - name: Commit the report
+        run: |
+          git config user.name "Source archiver"
+          git config user.email "348624350+good-luck-with-that-ops@users.noreply.github.com"
+          git add .github/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Source check: $(date +%F)"
+          git pull --rebase && git push

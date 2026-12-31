@@ -839,3 +839,6 @@ nav.main a.blog-chip:hover .bc{box-shadow:0 0 0 2px var(--amber)}
 .cf-post.newest b{font-size:22px}
 @media (max-width:700px){.cf-post{grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:start;padding:10px}.cf-post-txt b{font-size:17px}.cf-post-txt .sub{font-size:14px}.cf-post.newest{grid-template-columns:1fr}.cf-post.newest b{font-size:20px}}
 @media (max-width:700px){.pm-opts{max-height:62vh}.pm-opts li.pm-grp{position:sticky;top:0;background:var(--paper,#faf8f3);z-index:1}}
+
+/* Archived copy beside a source (archive.js) */
+a.arch{font-family:Archivo,sans-serif;font-size:12px;font-weight:400;color:var(--ink-2);background:none;text-decoration:underline;text-decoration-thickness:1px;white-space:nowrap}

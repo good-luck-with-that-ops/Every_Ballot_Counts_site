@@ -1,48 +1,48 @@
 # Built by publish.py on every publish (Amanda, Nov 22, 2026: the publisher keeps the week list, the not-seen line and the opinion card current; the lead and the note stay hers in home.yml). Do not edit here.
-built: 2026-11-27T10:49-05:00
-week_from: Nov 20
+built: 2026-12-31T02:04-05:00
+week_from: Dec 24
 week:
-- date: Nov 27
-  text: HHS would "establish a regulatory process for de-designating" State Domestic Violence Coalitions, which controls who receives FVPSA money. {D}
-  src: Tripwire 22 on the board
-  url: /tripwires/#row-22
+- date: Dec 30
+  text: A trade site's year-end review shows how far the fraud task force's crackdown reached into federal contracting. SBA suspended 1,091 companies in its 8(a) program for disadvantaged small businesses and told about 4,300 to turn over financial records. {R}
+  src: ExecutiveGov
+  url: https://www.executivegov.com/articles/federal-crackdown-contractor-fraud-2026-8a-sba-dow-gsa
   tw: 22
-- date: Nov 27
-  text: The AG "shall pursue Federal jurisdiction and seek the death penalty" for added murder categories and speed executions by "opposing dilatory litigation tactics" and "seeking expedited judicial consideration." {D}
-  src: <a href="https://public-inspection.federalregister.gov/2026-
-  url: /tripwires/#row-27
-  tw: 27
-- date: Nov 26
-  text: '248 "USAID Files" posted on the shuttered agency''s website, announced by Coristine; Vought: "more batches to come." {R}'
-  src: Tripwire 18 on the board
-  url: /tripwires/#row-18
-  tw: 18
-- date: Nov 25
-  text: Treasury CIO Sam Corcos, a DOGE hire whose "department is in charge of cybersecurity for the Treasury Department," kept shipping his AI-built game during the FinCEN intrusion. FinCEN has had an acting director since July. {R}
-  src: Tripwire 1 on the board
-  url: /tripwires/#row-1
+- date: Dec 29
+  text: Google says a hacker broke into a cloud testing environment on Dec 24 and 25 and copied code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Its parent company, Alphabet, reported the breach to the SEC as a material incident. {R}
+  src: Spokesman-Review
+  url: https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/
   tw: 1
-- date: Nov 25
-  text: The Ninth Circuit paused the order disqualifying Bill Essayli "pending the U.S. Supreme Court's review" of the Nevada (Chattah) case; he continues as First Assistant U.S. Attorney. {R}
-  src: Tripwire 6 on the board
-  url: /tripwires/#row-6
-  tw: 6
-- date: Nov 25
-  text: Two Georgia House Republicans ask state courts to void their losses and order new elections, one citing "at least 93 votes cast by people not eligible." {R}
-  src: <a href="https://georgiarecorder.com/2026/11/25/two-georgia-
-  url: /tripwires/#row-9
-  tw: 9
-- date: Nov 25
-  text: 'Mullin: "Governor Ferguson and his cronies may continue to obstruct us"; a second release says "rioters obstructed ICE vehicles" in Long Beach and that local police "were ordered to stand down." Third straight day of "obstruct" in DHS releases (PT-58, PT-65). {D}'
-  src: DHS release
-  url: /tripwires/#row-13
-  tw: 13
-- date: Nov 25
-  text: 'Byrne: "a Michigan town''s election equipment contained a secret (illegal) WiFi device communicating with Shenzhen, China"; Colbeck, whose brief for Lindell''s Election Crime Bureau it rested on, says the signal was "definitively traced to a TV''s HDMI adapter." {R}'
-  src: Tripwire 17 on the board
-  url: /tripwires/#row-17
-  tw: 17
-checked_not_seen: 'Not seen as of Friday, Nov 27, 9:45 am ET: any “significant incident” declaration under 6 U.S.C. 677b, or a DHS statement that an election incident is “likely to occur imminently”; any federal finding, advisory or order saying voting machines or their parts are compromised, unsafe or unusable; any official sentence tying a current hack to China, Russia or Iran.'
+- date: Dec 29
+  text: USCIS updates its policy manual to spell out when it can give people's immigration and citizenship records to federal, state and local agencies that ask. It names voter eligibility checks, public benefits and licensing. {R}
+  src: USCIS
+  url: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261229-CaseAssistance.pdf
+  tw: 11
+- date: Dec 29
+  text: Treasury and the IRS propose that charities acting as fiscal sponsors report each sponsored project on their annual return. They would list the project's names, address and website, its organizers' names, what it does, any countries it works in, and later its money in and out. {D}
+  src: Federal Register
+  url: https://www.federalregister.gov/d/2026-26568
+  tw: 18
+- date: Dec 29
+  text: Schumer names the Senate Democrats' committee members for the Congress that convenes Sunday. Whitehouse chairs Judiciary, Padilla Rules, Hassan Homeland Security, Warner Intelligence, Murray Appropriations and Warren Banking. {R}
+  src: Forth
+  url: https://www.forth.news/lists/ussen-schumer/CiWP2xUD49DfYDho45HKM
+  tw: 19
+- date: Dec 29
+  text: A New York federal judge finds that Trump Media's paid early feed of the president's posts, Truth API, likely violates the First and Fifth Amendments. He refuses to dismiss the suit but does not order the sales to stop yet; briefs on how far an order should go are due Jan 15. {D}
+  src: CourtListener
+  url: https://www.courtlistener.com/docket/74637796/103/the-intercept-media-inc-v-trump/
+  tw: 24
+- date: Dec 28
+  text: Wyoming declares a state of emergency after four cyber incidents in December and activates five National Guard members. It confirms personal information of residents and state employees was stolen, mostly on Christmas Day. {R}
+  src: State of Wyoming
+  url: https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update
+  tw: 3
+- date: Dec 28
+  text: The groups that won the voter-list ruling ask Judge Sooknanan to block DOJ's demand for Texas's full voter roll before it goes out around noon on Dec 30. {D}
+  src: CourtListener
+  url: https://www.courtlistener.com/docket/73218916/66/common-cause-v-us-department-of-justice/
+  tw: 4
+checked_not_seen: 'Not seen as of Wednesday, Dec 30, 9:15 pm ET: any “significant incident” declaration under 6 U.S.C. 677b, or a DHS statement that an election incident is “likely to occur imminently”; any federal finding, advisory or order saying voting machines or their parts are compromised, unsafe or unusable; any U.S. agency publicly blaming one of this fall’s hacks on China, Russia or Iran.'
 opinion:
   title: Scott Bessent FARMS More Than Soybeans (Carr Planted the Seeds)
   url: https://www.presumptionofirregularity.com/p/scott-bessent-farms-more-than-soybeans

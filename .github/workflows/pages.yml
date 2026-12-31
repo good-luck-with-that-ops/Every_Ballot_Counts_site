@@ -6,7 +6,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Mark board reviewed"]
+    workflows: ["Mark board reviewed", "Archive the sources"]
     types: [completed]
 
 permissions:

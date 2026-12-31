@@ -1,0 +1,42 @@
+# Sends newly cited government sources to the Wayback Machine and records the copies in assets/data/archive.json.
+# OFF until the repository variable ARCHIVE_ON is set to "true" and the two archive.org keys are saved as secrets.
+name: Archive the sources
+
+on:
+  push:
+    branches: [main]
+    paths: ["assets/data/timeline.json", "case-files/**", "_data/**", "profiles/**", "record/**"]
+  schedule:
+    - cron: "23 9 * * *"     # daily, to work through the backlog
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    if: vars.ARCHIVE_ON == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Save the sources
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+        run: |
+          OWN=""
+          if [ "${{ github.event_name }}" != "push" ] && [ "$(date +%u)" = "1" ]; then OWN="--own"; fi
+          python3 .github/scripts/archive_sources.py --max 60 $OWN
+      - name: Commit the list of copies
+        run: |
+          git config user.name "Source archiver"
+          git config user.email "348624350+good-luck-with-that-ops@users.noreply.github.com"
+          git add assets/data/archive.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Archived copies: $(date +%F)"
+          git pull --rebase && git push
