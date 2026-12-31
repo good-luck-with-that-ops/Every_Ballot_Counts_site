@@ -1,5 +1,5 @@
 # Built by publish.py on every publish (Amanda, Nov 22, 2026: the publisher keeps the week list, the not-seen line and the opinion card current; the lead and the note stay hers in home.yml). Do not edit here.
-built: 2026-12-31T02:04-05:00
+built: 2026-12-31T11:46-05:00
 week_from: Dec 24
 week:
 - date: Dec 30
@@ -7,6 +7,11 @@ week:
   src: ExecutiveGov
   url: https://www.executivegov.com/articles/federal-crackdown-contractor-fraud-2026-8a-sba-dow-gsa
   tw: 22
+- date: Dec 30
+  text: Two days after bombing Havana with no vote in Congress, Trump met his national security team to weigh new strikes on Iran. An official says he hasn’t decided. {R}
+  src: Tripwire 28 on the board
+  url: /tripwires/#row-28
+  tw: 28
 - date: Dec 29
   text: Google says a hacker broke into a cloud testing environment on Dec 24 and 25 and copied code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Its parent company, Alphabet, reported the breach to the SEC as a material incident. {R}
   src: Spokesman-Review
@@ -37,12 +42,7 @@ week:
   src: State of Wyoming
   url: https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update
   tw: 3
-- date: Dec 28
-  text: The groups that won the voter-list ruling ask Judge Sooknanan to block DOJ's demand for Texas's full voter roll before it goes out around noon on Dec 30. {D}
-  src: CourtListener
-  url: https://www.courtlistener.com/docket/73218916/66/common-cause-v-us-department-of-justice/
-  tw: 4
-checked_not_seen: 'Not seen as of Wednesday, Dec 30, 9:15 pm ET: any “significant incident” declaration under 6 U.S.C. 677b, or a DHS statement that an election incident is “likely to occur imminently”; any federal finding, advisory or order saying voting machines or their parts are compromised, unsafe or unusable; any U.S. agency publicly blaming one of this fall’s hacks on China, Russia or Iran.'
+checked_not_seen: 'Not seen as of Thursday, Dec 31, 10:40 am ET: any “significant incident” declaration under 6 U.S.C. 677b, or a DHS statement that an election incident is “likely to occur imminently”; any federal finding, advisory or order saying voting machines or their parts are compromised, unsafe or unusable; any U.S. agency publicly blaming one of this fall’s hacks on China, Russia or Iran.'
 opinion:
   title: Scott Bessent FARMS More Than Soybeans (Carr Planted the Seeds)
   url: https://www.presumptionofirregularity.com/p/scott-bessent-farms-more-than-soybeans
