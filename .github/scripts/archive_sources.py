@@ -20,7 +20,7 @@ API = os.environ.get("SPN_BASE", "https://web.archive.org")
 PAUSE = float(os.environ.get("SPN_PAUSE", "8"))
 CONNECT, TIMEOUT = 15, float(os.environ.get("SPN_TIMEOUT", "60"))
 KEYS = (os.environ.get("IA_ACCESS_KEY", ""), os.environ.get("IA_SECRET_KEY", ""))
-RETRY_DAYS, MAX_TRIES = 7, 4
+DAILY_TRIES = 14   # a page that fails is tried again every day for two weeks, then once a week
 NOT_THE_PAGE = re.compile(r"same snapshot|timed out|unreachable|urlopen", re.I)   # our connection, not the page: try again next run
 STOP_AT = time.time() + 60 * float(os.environ.get("MAX_MINUTES", "60"))   # finish well inside the job's 90-minute limit
 SITE = "https://everyballotcounts.io"
@@ -109,7 +109,8 @@ def main():
     today = dt.date.today()
     def due(u):
         f = failed.get(u)
-        return not f or NOT_THE_PAGE.search(f["why"]) or (f["tries"] < MAX_TRIES and (today - dt.date.fromisoformat(f["last"])).days >= RETRY_DAYS)
+        if not f or NOT_THE_PAGE.search(f["why"]): return True
+        return (today - dt.date.fromisoformat(f["last"])).days >= (1 if f["tries"] < DAILY_TRIES else 7)
     gov = [u for u in links() if is_gov(u)]
     todo = [(u, "3650d") for u in gov if u not in copies and not SKIP.search(u) and due(u)]
     # A source already saved by someone still gets one capture from us, close to the day we cited it.
