@@ -33,6 +33,7 @@ jobs:
           if [ "${{ github.event_name }}" != "push" ] && [ "$(date +%u)" = "1" ]; then OWN="--own"; fi
           python3 .github/scripts/archive_sources.py --max 60 $OWN
       - name: Commit the list of copies
+        if: always()
         run: |
           git config user.name "Source archiver"
           git config user.email "348624350+good-luck-with-that-ops@users.noreply.github.com"

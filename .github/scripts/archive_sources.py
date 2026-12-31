@@ -20,6 +20,7 @@ API = os.environ.get("SPN_BASE", "https://web.archive.org")
 PAUSE = float(os.environ.get("SPN_PAUSE", "8"))
 KEYS = (os.environ.get("IA_ACCESS_KEY", ""), os.environ.get("IA_SECRET_KEY", ""))
 RETRY_DAYS, MAX_TRIES = 7, 4
+STOP_AT = time.time() + 60 * float(os.environ.get("MAX_MINUTES", "60"))   # finish well inside the job's 90-minute limit
 SITE = "https://everyballotcounts.io"
 # Portals built on the fly: a capture saves an empty shell, so the record itself has to be cited instead.
 SKIP = re.compile(r"usaspending\.gov|(^|[./])sam\.gov|fpds\.gov|regulations\.gov|/search\b|[?&](q|query|term|conditions)", re.I)
@@ -86,15 +87,17 @@ def main():
     if A.dry_run: print("\n".join(u for u, _ in todo)); return 0
     if not all(KEYS): print("No archive.org keys set; nothing sent."); return 0
     ok = 0
+    def write():
+        OUT.write_text(json.dumps({"updated": today.isoformat(), "count": len(copies), "copies": dict(sorted(copies.items())), "failed": dict(sorted(failed.items()))}, ensure_ascii=False, indent=0), encoding="utf-8")
     for u, fresh in todo:
+        if time.time() > STOP_AT: print("Out of time; the rest go next run."); break
         try:
-            a, d = save(u, fresh); copies[u] = {"u": a, "d": d}; failed.pop(u, None); ok += 1; print("saved  ", u)
+            a, d = save(u, fresh); copies[u] = {"u": a, "d": d}; failed.pop(u, None); ok += 1; print("saved  ", u, flush=True)
         except Stop as e: print("STOPPED:", e); break
         except (ValueError, OSError, KeyError) as e:
-            failed[u] = {"why": str(e)[:120], "last": today.isoformat(), "tries": failed.get(u, {}).get("tries", 0) + 1}; print("failed ", u, "|", e)
+            failed[u] = {"why": str(e)[:120], "last": today.isoformat(), "tries": failed.get(u, {}).get("tries", 0) + 1}; print("failed ", u, "|", e, flush=True)
+        write()   # after every page, so a run that is cut short keeps what it saved
         time.sleep(PAUSE)
-    if ok or todo:
-        OUT.write_text(json.dumps({"updated": today.isoformat(), "count": len(copies), "copies": dict(sorted(copies.items())), "failed": dict(sorted(failed.items()))}, ensure_ascii=False, indent=0), encoding="utf-8")
     print("done: %d saved, %d on file, %d failing" % (ok, len(copies), len(failed)))
     return 0
 
