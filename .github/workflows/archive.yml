@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest list, not the one from when this run was queued
       - name: Save the sources
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}

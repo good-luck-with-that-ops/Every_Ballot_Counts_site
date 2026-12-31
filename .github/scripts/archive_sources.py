@@ -7,7 +7,7 @@ Internet Archive's Save Page Now to capture them, and writes assets/data/archive
 Needs IA_ACCESS_KEY and IA_SECRET_KEY (from archive.org/account/s3.php), stored as GitHub Actions secrets.
 Only links that are already public on the site are ever sent.
 """
-import argparse, datetime as dt, json, os, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, datetime as dt, http.client, json, os, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--max", type=int, default=60, help="most pages to send in one run")
@@ -18,8 +18,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "assets/data/archive.json"
 API = os.environ.get("SPN_BASE", "https://web.archive.org")
 PAUSE = float(os.environ.get("SPN_PAUSE", "8"))
+TIMEOUT = float(os.environ.get("SPN_TIMEOUT", "45"))
 KEYS = (os.environ.get("IA_ACCESS_KEY", ""), os.environ.get("IA_SECRET_KEY", ""))
 RETRY_DAYS, MAX_TRIES = 7, 4
+NOT_THE_PAGE = re.compile(r"same snapshot|timed out|unreachable|urlopen", re.I)   # our connection, not the page: try again next run
 STOP_AT = time.time() + 60 * float(os.environ.get("MAX_MINUTES", "60"))   # finish well inside the job's 90-minute limit
 SITE = "https://everyballotcounts.io"
 # Portals built on the fly: a capture saves an empty shell, so the record itself has to be cited instead.
@@ -45,9 +47,24 @@ def is_gov(u):
 def call(path, data=None):
     req = urllib.request.Request(API + path, data=urllib.parse.urlencode(data).encode() if data else None,
         headers={"Accept": "application/json", "Authorization": "LOW %s:%s" % KEYS, "User-Agent": "everyballotcounts.io source archiver"})
-    with urllib.request.urlopen(req, timeout=60) as r: return json.loads(r.read().decode())
+    for wait in (10, 20, 40, None):   # the archive often drops connections; one dropped call doesn't mean the page failed
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r: return json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or wait is None: raise
+        except (OSError, http.client.HTTPException) as e:
+            if wait is None: raise Unreachable(str(e) or type(e).__name__)
+        time.sleep(wait * PAUSE / 8)
 
 class Stop(Exception): pass
+class Unreachable(Exception): pass
+
+def existing(url, why):
+    """The archive says a recent copy exists ("made 42 hours, 29 minutes ago"): return that copy, or None."""
+    if "same snapshot" not in (why or ""): return None
+    n = {k: int(v) for v, k in re.findall(r"(\d+) (day|hour|minute)", why.split(" ago")[0])}
+    t = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=n.get("day", 0), hours=n.get("hour", 0), minutes=n.get("minute", 0))
+    return "https://web.archive.org/web/%s/%s" % (t.strftime("%Y%m%d%H%M"), url), t.strftime("%Y-%m-%d")   # Wayback opens the nearest copy
 
 def save(url, fresh):
     """Returns (archived url, date) or raises ValueError with the archive's reason."""
@@ -56,6 +73,8 @@ def save(url, fresh):
         if e.code in (401, 403): raise Stop("the archive refused the keys (HTTP %d)" % e.code)
         if e.code == 429: raise Stop("the archive asked us to slow down (HTTP 429)")
         raise ValueError("HTTP %d" % e.code)
+    had = existing(url, j.get("message") or j.get("status_ext"))
+    if had: return had
     job = j.get("job_id")
     if not job: raise ValueError(j.get("status_ext") or j.get("message") or "no job id")
     for _ in range(30):
@@ -64,6 +83,8 @@ def save(url, fresh):
         if s.get("status") == "success":
             t = s["timestamp"]
             return "https://web.archive.org/web/%s/%s" % (t, s.get("original_url") or url), "%s-%s-%s" % (t[:4], t[4:6], t[6:8])
+        had = existing(url, s.get("message")) or existing(url, s.get("status_ext"))
+        if had: return had
         if s.get("status") == "error": raise ValueError(s.get("status_ext") or "error")
     raise ValueError("timed out")
 
@@ -73,10 +94,11 @@ def main():
     today = dt.date.today()
     def due(u):
         f = failed.get(u)
-        return not f or (f["tries"] < MAX_TRIES and (today - dt.date.fromisoformat(f["last"])).days >= RETRY_DAYS)
+        return not f or NOT_THE_PAGE.search(f["why"]) or (f["tries"] < MAX_TRIES and (today - dt.date.fromisoformat(f["last"])).days >= RETRY_DAYS)
     gov = [u for u in links() if is_gov(u)]
     todo = [(u, "3650d") for u in gov if u not in copies and not SKIP.search(u) and due(u)]
     # A source already saved by someone still gets one capture from us, close to the day we cited it.
+    todo.sort(key=lambda x: x[0] in failed)   # pages never tried go first
     todo = [(u, "30d") for u, _ in todo][: A.max]
     if A.own:
         own = [SITE + p for p in ("/", "/tripwires/", "/case-files/", "/record/timeline/", "/record/phrase-trail/", "/record/registry/", "/corrections/", "/assets/data/timeline.json", "/assets/data/archive.json")]
@@ -86,15 +108,19 @@ def main():
     print("%d government links on the site, %d with a copy on file, sending %d" % (len(gov), sum(u in copies for u in gov), len(todo)))
     if A.dry_run: print("\n".join(u for u, _ in todo)); return 0
     if not all(KEYS): print("No archive.org keys set; nothing sent."); return 0
-    ok = 0
+    ok = down = 0
     def write():
         OUT.write_text(json.dumps({"updated": today.isoformat(), "count": len(copies), "copies": dict(sorted(copies.items())), "failed": dict(sorted(failed.items()))}, ensure_ascii=False, indent=0), encoding="utf-8")
     for u, fresh in todo:
         if time.time() > STOP_AT: print("Out of time; the rest go next run."); break
         try:
-            a, d = save(u, fresh); copies[u] = {"u": a, "d": d}; failed.pop(u, None); ok += 1; print("saved  ", u, flush=True)
+            a, d = save(u, fresh); copies[u] = {"u": a, "d": d}; failed.pop(u, None); ok += 1; down = 0; print("saved  ", d, u, flush=True)
         except Stop as e: print("STOPPED:", e); break
+        except Unreachable as e:
+            down += 1; failed[u] = {"why": "archive unreachable: " + str(e)[:80], "last": today.isoformat(), "tries": failed.get(u, {}).get("tries", 0)}; print("no answer", u, "|", e, flush=True)
+            if down == 4: print("STOPPED: the archive isn't answering; the rest go next run."); write(); break
         except (ValueError, OSError, KeyError) as e:
+            down = 0
             failed[u] = {"why": str(e)[:120], "last": today.isoformat(), "tries": failed.get(u, {}).get("tries", 0) + 1}; print("failed ", u, "|", e, flush=True)
         write()   # after every page, so a run that is cut short keeps what it saved
         time.sleep(PAUSE)
