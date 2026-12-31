@@ -7,11 +7,12 @@ on:
     branches: [main]
     paths: ["assets/data/timeline.json", "case-files/**", "_data/**", "profiles/**", "record/**"]
   schedule:
-    - cron: "23 9 * * *"     # daily, to work through the backlog
+    - cron: "23 9 * * *"     # daily
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write      # to rebuild the site after each batch
 
 concurrency:
   group: archive
@@ -21,25 +22,14 @@ jobs:
   archive:
     if: vars.ARCHIVE_ON == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main   # the newest list, not the one from when this run was queued
-      - name: Save the sources
+      - name: Save the sources in batches, publishing the list after each one
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
-        run: |
-          OWN=""
-          if [ "${{ github.event_name }}" != "push" ] && [ "$(date +%u)" = "1" ]; then OWN="--own"; fi
-          python3 .github/scripts/archive_sources.py --max 60 $OWN
-      - name: Commit the list of copies
-        if: always()
-        run: |
-          git config user.name "Source archiver"
-          git config user.email "348624350+good-luck-with-that-ops@users.noreply.github.com"
-          git add assets/data/archive.json || true
-          git diff --cached --quiet && exit 0
-          git commit -m "Archived copies: $(date +%F)"
-          git pull --rebase && git push
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/archive_batches.sh "${{ github.event_name }}"

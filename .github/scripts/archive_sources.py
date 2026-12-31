@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "assets/data/archive.json"
 API = os.environ.get("SPN_BASE", "https://web.archive.org")
 PAUSE = float(os.environ.get("SPN_PAUSE", "8"))
-TIMEOUT = float(os.environ.get("SPN_TIMEOUT", "45"))
+CONNECT, TIMEOUT = 15, float(os.environ.get("SPN_TIMEOUT", "60"))
 KEYS = (os.environ.get("IA_ACCESS_KEY", ""), os.environ.get("IA_SECRET_KEY", ""))
 RETRY_DAYS, MAX_TRIES = 7, 4
 NOT_THE_PAGE = re.compile(r"same snapshot|timed out|unreachable|urlopen", re.I)   # our connection, not the page: try again next run
@@ -44,15 +44,30 @@ def is_gov(u):
     h = (urllib.parse.urlparse(u).hostname or "").lower()
     return bool(re.search(r"\.(gov|mil)$", h))
 
+CONN = [None]   # one connection, reused: opening a new one is the step that fails most often
+def once(path, body, head):
+    """One request. Returns (HTTP status, text)."""
+    if CONN[0] is None:
+        u = urllib.parse.urlparse(API)
+        c = (http.client.HTTPSConnection if u.scheme == "https" else http.client.HTTPConnection)(u.netloc, timeout=CONNECT)
+        c.connect(); c.sock.settimeout(TIMEOUT); CONN[0] = c
+    CONN[0].request("POST" if body else "GET", path, body, head); r = CONN[0].getresponse(); text = r.read().decode("utf-8", "replace")
+    if r.will_close: CONN[0].close(); CONN[0] = None
+    return r.status, text
+
 def call(path, data=None):
-    req = urllib.request.Request(API + path, data=urllib.parse.urlencode(data).encode() if data else None,
-        headers={"Accept": "application/json", "Authorization": "LOW %s:%s" % KEYS, "User-Agent": "everyballotcounts.io source archiver"})
-    for wait in (10, 20, 40, None):   # the archive often drops connections; one dropped call doesn't mean the page failed
+    body = urllib.parse.urlencode(data).encode() if data else None
+    head = {"Accept": "application/json", "Authorization": "LOW %s:%s" % KEYS, "User-Agent": "everyballotcounts.io source archiver"}
+    if body: head["Content-Type"] = "application/x-www-form-urlencoded"
+    for wait in (3, 10, 20, 30, None):   # the archive often drops connections; one dropped call doesn't mean the page failed
         try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as r: return json.loads(r.read().decode())
-        except urllib.error.HTTPError as e:
-            if e.code < 500 or wait is None: raise
+            code, text = once(path, body, head)
+            if code < 400: return json.loads(text)
+            if code < 500 or wait is None: raise urllib.error.HTTPError(path, code, text[:80], None, None)
+        except urllib.error.HTTPError: raise
         except (OSError, http.client.HTTPException) as e:
+            if CONN[0]: CONN[0].close()
+            CONN[0] = None
             if wait is None: raise Unreachable(str(e) or type(e).__name__)
         time.sleep(wait * PAUSE / 8)
 
@@ -78,7 +93,7 @@ def save(url, fresh):
     job = j.get("job_id")
     if not job: raise ValueError(j.get("status_ext") or j.get("message") or "no job id")
     for _ in range(30):
-        time.sleep(min(PAUSE, 6))
+        time.sleep(PAUSE)
         s = call("/save/status/" + job)
         if s.get("status") == "success":
             t = s["timestamp"]
