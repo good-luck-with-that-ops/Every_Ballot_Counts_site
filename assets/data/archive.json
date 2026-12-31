@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-31",
-"count": 101,
+"count": 150,
 "copies": {
 "https://abrc-usastaffing.opm.gov/hc/en-us/articles/45424491215379-New-Hire-Approval-Process-in-USA-Staffing": {
 "u": "https://web.archive.org/web/20261231190356/https://abrc-usastaffing.opm.gov/auth/v3/signin?brand_id=44148786479251&locale=en-us&return_to=https%3A%2F%2Fabrc-usastaffing.opm.gov%2Fhc%2Fen-us%2Farticles%2F45424491215379-New-Hire-Approval-Process-in-USA-Staffing&role=end_user",
@@ -26,6 +26,10 @@
 "u": "https://web.archive.org/web/202612070723/https://bsaefiling.fincen.gov",
 "d": "2026-12-07"
 },
+"https://clerk.house.gov/documents/Foreign_Born.pdf": {
+"u": "https://web.archive.org/web/202612110200/https://clerk.house.gov/documents/Foreign_Born.pdf",
+"d": "2026-12-11"
+},
 "https://democrats-appropriations.house.gov/news/press-releases/delauro-statement-nomination-eric-ueland-lead-government-accountability-office": {
 "u": "https://web.archive.org/web/20261231185906/https://democrats-appropriations.house.gov/news/press-releases/delauro-statement-nomination-eric-ueland-lead-government-accountability-office",
 "d": "2026-12-31"
@@ -37,6 +41,14 @@
 "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf": {
 "u": "https://web.archive.org/web/202612101502/https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
 "d": "2026-12-10"
+},
+"https://democrats-naturalresources.house.gov/media/press-releases/top-natural-resources-committee-democrats-question-independence-of-trumps-interior-watchdog-pick-order-him-to-preserve-records-amid-shredding-reports": {
+"u": "https://web.archive.org/web/20261231195427/https://democrats-naturalresources.house.gov/media/press-releases/top-natural-resources-committee-democrats-question-independence-of-trumps-interior-watchdog-pick-order-him-to-preserve-records-amid-shredding-reports",
+"d": "2026-12-31"
+},
+"https://docs.fcc.gov/public/attachments/DOC-422746A1.pdf": {
+"u": "https://web.archive.org/web/202612021819/https://docs.fcc.gov/public/attachments/DOC-422746A1.pdf",
+"d": "2026-12-02"
 },
 "https://dodcio.defense.gov/About-DoW-CIO/Bios/McCarthy/": {
 "u": "https://web.archive.org/web/20261231191008/https://dodcio.defense.gov/About/Bios/McCarthy/",
@@ -54,6 +66,10 @@
 "u": "https://web.archive.org/web/20261231192226/https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/A9F88F6167796EF985258E04002DDA12/$FILE/Lee-Zeldin-2026-278ANNU.pdf",
 "d": "2026-12-31"
 },
+"https://files.gao.gov/reports/GAO-26-107992/index.html": {
+"u": "https://web.archive.org/web/202612070838/https://files.gao.gov/reports/GAO-26-107992/index.html",
+"d": "2026-12-07"
+},
 "https://foia.blogs.archives.gov/2026/11/16/2026-2028-foia-advisory-committee-members-appointed/": {
 "u": "https://web.archive.org/web/20261231191704/https://foia.blogs.archives.gov/2026/11/16/2026-2028-foia-advisory-committee-members-appointed/",
 "d": "2026-12-31"
@@ -70,9 +86,21 @@
 "u": "https://web.archive.org/web/20261231192119/https://lda.gov/filings/public/filing/1abc8d68-b2d0-4b71-84b1-bfa616448343/print/",
 "d": "2026-12-31"
 },
+"https://lda.gov/filings/public/filing/98e1ab1b-e2c2-43fb-8cbe-1e10a8c28bab/print/": {
+"u": "https://web.archive.org/web/20261231195109/https://lda.gov/filings/public/filing/98e1ab1b-e2c2-43fb-8cbe-1e10a8c28bab/print/",
+"d": "2026-12-31"
+},
 "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/": {
 "u": "https://web.archive.org/web/20261231192153/https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/",
 "d": "2026-12-31"
+},
+"https://legacy.sba.gov/article/2026/07/30/justice-departments-fraud-division-announces-unprecedented-fraud-enforcement-actions-southeast": {
+"u": "https://web.archive.org/web/20261231195842/https://legacy.sba.gov/article/2026/07/30/justice-departments-fraud-division-announces-unprecedented-fraud-enforcement-actions-southeast",
+"d": "2026-12-31"
+},
+"https://media.defense.gov/2026/Sep/28/2004007869/-1/-1/1/UPDATE-ON-IMPLEMENTATION-OF-THE-2026-NATIONAL-DEFENSE-STRATEGY-AS-SUBMITTED-TO-THE-SENATE-ARMED-SERVICES-COMMITTEE.PDF": {
+"u": "https://web.archive.org/web/202612130531/https://media.defense.gov/2026/Sep/28/2004007869/-1/-1/1/UPDATE-ON-IMPLEMENTATION-OF-THE-2026-NATIONAL-DEFENSE-STRATEGY-AS-SUBMITTED-TO-THE-SENATE-ARMED-SERVICES-COMMITTEE.PDF",
+"d": "2026-12-13"
 },
 "https://modernskies.faa.gov/": {
 "u": "https://web.archive.org/web/20261231181628/https://modernskies.faa.gov/",
@@ -82,9 +110,21 @@
 "u": "https://web.archive.org/web/202612160418/https://ottertailcounty.gov/notice-of-data-security-incident/",
 "d": "2026-12-16"
 },
+"https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-demands-agencies-not-destroy-records": {
+"u": "https://web.archive.org/web/202612230638/https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-demands-agencies-not-destroy-records",
+"d": "2026-12-23"
+},
 "https://oversightdemocrats.house.gov/news/press-releases/ranking-members-robert-garcia-rick-larsen-bennie-g-thompson-call-for-inspector-general-investigation-into-corey-lewandowskis-influence-over-dhs-contracts": {
 "u": "https://web.archive.org/web/202612150949/https://oversightdemocrats.house.gov/news/press-releases/ranking-members-robert-garcia-rick-larsen-bennie-g-thompson-call-for-inspector-general-investigation-into-corey-lewandowskis-influence-over-dhs-contracts",
 "d": "2026-12-15"
+},
+"https://public-inspection.federalregister.gov/2026-21578.pdf": {
+"u": "https://web.archive.org/web/20261231193849/https://public-inspection.federalregister.gov/2026-21578.pdf",
+"d": "2026-12-31"
+},
+"https://public-inspection.federalregister.gov/2026-21695.pdf": {
+"u": "https://web.archive.org/web/20261231193644/https://public-inspection.federalregister.gov/2026-21695.pdf",
+"d": "2026-12-31"
 },
 "https://public-inspection.federalregister.gov/2026-23059.pdf": {
 "u": "https://web.archive.org/web/20261231190306/https://public-inspection.federalregister.gov/2026-23059.pdf",
@@ -104,6 +144,10 @@
 },
 "https://public-inspection.federalregister.gov/2026-23461.pdf": {
 "u": "https://web.archive.org/web/20261231185810/https://public-inspection.federalregister.gov/2026-23461.pdf",
+"d": "2026-12-31"
+},
+"https://public-inspection.federalregister.gov/2026-23462.pdf": {
+"u": "https://web.archive.org/web/20261231194921/https://public-inspection.federalregister.gov/2026-23462.pdf",
 "d": "2026-12-31"
 },
 "https://public-inspection.federalregister.gov/2026-23529.pdf": {
@@ -134,6 +178,10 @@
 "u": "https://web.archive.org/web/202612230831/https://resources.data.gov",
 "d": "2026-12-23"
 },
+"https://seb.ga.gov/dhs-report-georgia-voter-roll-findings/": {
+"u": "https://web.archive.org/web/20261231200252/https://seb.ga.gov/dhs-report-georgia-voter-roll-findings/",
+"d": "2026-12-31"
+},
 "https://seb.ga.gov/wp-content/uploads/2026/08/2026-05-01_minutes.pdf": {
 "u": "https://web.archive.org/web/20261231191402/https://seb.ga.gov/wp-content/uploads/2026/08/2026-05-01_minutes.pdf",
 "d": "2026-12-31"
@@ -154,6 +202,18 @@
 "u": "https://web.archive.org/web/20261231191232/https://www.bennet.senate.gov/wp-content/uploads/2026/06/26.06.08-Letter-to-Acting-AG-Blanche-on-Election-Offenses-Manual-Changes-FINAL-1.pdf",
 "d": "2026-12-31"
 },
+"https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/26-1774O-01A.pdf": {
+"u": "https://web.archive.org/web/20261231195918/https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/26-1774O-01A.pdf",
+"d": "2026-12-31"
+},
+"https://www.census.gov/content/dam/Census/library/publications/2026/dir/noncitizen-voting-in-the-2020-election.pdf": {
+"u": "https://web.archive.org/web/202612091951/https://www.census.gov/content/dam/Census/library/publications/2026/dir/noncitizen-voting-in-the-2020-election.pdf",
+"d": "2026-12-09"
+},
+"https://www.cisa.gov/defense-industrial-base-sector": {
+"u": "https://web.archive.org/web/202612042323/https://www.cisa.gov/defense-industrial-base-sector",
+"d": "2026-12-04"
+},
 "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide": {
 "u": "https://web.archive.org/web/202612182204/https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
 "d": "2026-12-18"
@@ -162,8 +222,20 @@
 "u": "https://web.archive.org/web/20261231155928/https://www.cisa.gov/sites/default/files/2026-09/Voter-Registration-Database-Threats-FINAL.pdf",
 "d": "2026-12-31"
 },
+"https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": {
+"u": "https://web.archive.org/web/202612240511/https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+"d": "2026-12-24"
+},
 "https://www.cisa.gov/topics/industrial-control-systems/ci-fortify": {
 "u": "https://web.archive.org/web/20261231182728/https://www.cisa.gov/topics/industrial-control-systems/ci-fortify",
+"d": "2026-12-31"
+},
+"https://www.democrats.senate.gov/imo/media/doc/202606.26letterfromsenatorstoadminrepreservationofelectionrecords.pdf": {
+"u": "https://web.archive.org/web/20261231200215/https://www.democrats.senate.gov/imo/media/doc/202606.26letterfromsenatorstoadminrepreservationofelectionrecords.pdf",
+"d": "2026-12-31"
+},
+"https://www.democrats.senate.gov/newsroom/press-releases/after-trump-threatens-to-take-over-the-voting-leader-schumer-senator-warner-and-senate-democrats-warn-agency-heads-no-cover-ups-preserve-all-election-records": {
+"u": "https://web.archive.org/web/20261231200139/https://www.democrats.senate.gov/newsroom/press-releases/after-trump-threatens-to-take-over-the-voting-leader-schumer-senator-warner-and-senate-democrats-warn-agency-heads-no-cover-ups-preserve-all-election-records",
 "d": "2026-12-31"
 },
 "https://www.dhs.gov/news-releases/press-releases": {
@@ -194,6 +266,30 @@
 "u": "https://web.archive.org/web/20261231191547/https://www.eac.gov/sites/default/files/2026-02/BOA_Roster_for_Website_022426.pdf",
 "d": "2026-12-31"
 },
+"https://www.faa.gov/newsroom/dot-dow-dhs-join-forces-protect-southern-border-airspace": {
+"u": "https://web.archive.org/web/20261231194147/https://www.faa.gov/newsroom/dot-dow-dhs-join-forces-protect-southern-border-airspace",
+"d": "2026-12-31"
+},
+"https://www.fbi.gov/news/stories/new-center-brings-agencies-together-to-detect-fraud-across-government-programs": {
+"u": "https://web.archive.org/web/20261231194839/https://www.fbi.gov/news/stories/new-center-brings-agencies-together-to-detect-fraud-across-government-programs",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/d/2026-20321": {
+"u": "https://web.archive.org/web/202612060006/https://www.federalregister.gov/d/2026-20321",
+"d": "2026-12-06"
+},
+"https://www.federalregister.gov/d/2026-21314": {
+"u": "https://web.archive.org/web/20261231194112/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/d/2026-21315": {
+"u": "https://web.archive.org/web/20261231194036/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/d/2026-21619": {
+"u": "https://web.archive.org/web/20261231193734/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
 "https://www.federalregister.gov/d/2026-24266": {
 "u": "https://web.archive.org/web/20261231175354/https://unblock.federalregister.gov/",
 "d": "2026-12-31"
@@ -208,6 +304,14 @@
 },
 "https://www.federalregister.gov/documents/2018/09/14/2018-20203/imposing-certain-sanctions-in-the-event-of-foreign-interference-in-a-united-states-election": {
 "u": "https://web.archive.org/web/20261231172605/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/documents/2026/08/14/2026-16630/updates-and-amendments-to-the-civil-service-rules": {
+"u": "https://web.archive.org/web/20261231195709/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/documents/2026/09/10/2026-18481/": {
+"u": "https://web.archive.org/web/20261231195039/https://unblock.federalregister.gov/",
 "d": "2026-12-31"
 },
 "https://www.federalregister.gov/documents/2026/10/23/2026-21695/privacy-act-of-1974-system-of-records": {
@@ -238,8 +342,24 @@
 "u": "https://web.archive.org/web/20261231190528/https://www.gao.gov/assets/gao-24-105738.pdf",
 "d": "2026-12-31"
 },
+"https://www.gao.gov/assets/gao-26-107992.pdf": {
+"u": "https://web.archive.org/web/202612191759/https://www.gao.gov/assets/gao-26-107992.pdf",
+"d": "2026-12-19"
+},
 "https://www.gao.gov/products/gao-25-107030": {
 "u": "https://web.archive.org/web/20261231182327/https://www.gao.gov/products/gao-25-107030",
+"d": "2026-12-31"
+},
+"https://www.gao.gov/products/gao-26-108192": {
+"u": "https://web.archive.org/web/202612191152/https://www.gao.gov/products/gao-26-108192",
+"d": "2026-12-19"
+},
+"https://www.govinfo.gov/content/pkg/CREC-2026-09-14/html/CREC-2026-09-14-pt1-PgS4641.htm": {
+"u": "https://web.archive.org/web/20261231194956/https://www.govinfo.gov/content/pkg/CREC-2026-09-14/html/CREC-2026-09-14-pt1-PgS4641.htm",
+"d": "2026-12-31"
+},
+"https://www.govinfo.gov/content/pkg/FR-2015-03-24/html/2015-06691.htm": {
+"u": "https://web.archive.org/web/20261231193701/https://www.govinfo.gov/content/pkg/FR-2015-03-24/html/2015-06691.htm",
 "d": "2026-12-31"
 },
 "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24114.pdf": {
@@ -266,6 +386,10 @@
 "u": "https://web.archive.org/web/20261231190906/https://www.hsgac.senate.gov/wp-content/uploads/2026-6-4-Blumenthal-Warren-Letter-to-Jon-Koval.pdf",
 "d": "2026-12-31"
 },
+"https://www.hsgac.senate.gov/wp-content/uploads/Testimony-Shirley-2026-07-15.pdf": {
+"u": "https://web.archive.org/web/20261231195934/https://www.hsgac.senate.gov/wp-content/uploads/Testimony-Shirley-2026-07-15.pdf",
+"d": "2026-12-31"
+},
 "https://www.hud.gov/news/hud-no-26-091": {
 "u": "https://web.archive.org/web/202612171005/https://www.hud.gov/news/hud-no-26-091",
 "d": "2026-12-17"
@@ -282,9 +406,29 @@
 "u": "https://web.archive.org/web/20261231191057/https://www.justice.gov/olc/media/1440346/dl",
 "d": "2026-12-31"
 },
+"https://www.justice.gov/opa/media/1465036/dl": {
+"u": "https://web.archive.org/web/20261231194551/https://www.justice.gov/opa/media/1465036/dl",
+"d": "2026-12-31"
+},
+"https://www.justice.gov/opa/media/1466286/dl": {
+"u": "https://web.archive.org/web/20261231194357/https://www.justice.gov/opa/media/1466286/dl",
+"d": "2026-12-31"
+},
+"https://www.justice.gov/opa/media/1470291/dl?inline": {
+"u": "https://web.archive.org/web/20261231194533/https://www.justice.gov/opa/media/1470291/dl?inline",
+"d": "2026-12-31"
+},
 "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme": {
 "u": "https://web.archive.org/web/202612171316/https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
 "d": "2026-12-17"
+},
+"https://www.justice.gov/opa/pr/department-justice-announces-launch-national-fraud-detection-center-combat-fraud-against": {
+"u": "https://web.archive.org/web/20261231195232/https://www.justice.gov/opa/pr/department-justice-announces-launch-national-fraud-detection-center-combat-fraud-against",
+"d": "2026-12-31"
+},
+"https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force": {
+"u": "https://web.archive.org/web/202612052114/https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force",
+"d": "2026-12-05"
 },
 "https://www.justice.gov/opa/pr/doj-monitor-elections-all-50-states-first-time": {
 "u": "https://web.archive.org/web/202612241417/https://www.justice.gov/opa/pr/doj-monitor-elections-all-50-states-first-time",
@@ -298,9 +442,17 @@
 "u": "https://web.archive.org/web/202612151145/https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
 "d": "2026-12-15"
 },
+"https://www.justice.gov/opa/pr/justice-department-announces-charges-involving-48-aliens-election-related-crimes": {
+"u": "https://web.archive.org/web/202612230945/https://www.justice.gov/opa/pr/justice-department-announces-charges-involving-48-aliens-election-related-crimes",
+"d": "2026-12-23"
+},
 "https://www.justice.gov/opa/pr/justice-department-announces-charges-involving-63-individuals-election-related-crimes": {
 "u": "https://web.archive.org/web/202612142041/https://www.justice.gov/opa/pr/justice-department-announces-charges-involving-63-individuals-election-related-crimes",
 "d": "2026-12-14"
+},
+"https://www.justice.gov/opa/pr/justice-department-announces-innovative-whistleblower-rewards-program-combat-fraud": {
+"u": "https://web.archive.org/web/202612200839/https://www.justice.gov/opa/pr/justice-department-announces-innovative-whistleblower-rewards-program-combat-fraud",
+"d": "2026-12-20"
 },
 "https://www.justice.gov/opa/pr/justice-department-awards-jackson-mississippi-more-63m-combat-violent-crime-and-restore-law": {
 "u": "https://web.archive.org/web/20261231190852/https://www.justice.gov/opa/pr/justice-department-awards-jackson-mississippi-more-63m-combat-violent-crime-and-restore-law",
@@ -309,6 +461,10 @@
 "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations": {
 "u": "https://web.archive.org/web/20261231163019/https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
 "d": "2026-12-31"
+},
+"https://www.justice.gov/opa/pr/justice-department-charges-28-foreign-nationals-california-election-crimes": {
+"u": "https://web.archive.org/web/202612080942/https://www.justice.gov/opa/pr/justice-department-charges-28-foreign-nationals-california-election-crimes",
+"d": "2026-12-08"
 },
 "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law": {
 "u": "https://web.archive.org/web/202612260911/https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
@@ -334,9 +490,21 @@
 "u": "https://web.archive.org/web/202612230811/https://www.nsa.gov/",
 "d": "2026-12-23"
 },
+"https://www.odni.gov/14064/pr-12-26/": {
+"u": "https://web.archive.org/web/202612240341/https://www.odni.gov/14064/pr-12-26/",
+"d": "2026-12-24"
+},
+"https://www.padilla.senate.gov/wp-content/uploads/09.13.26-Senate-Whistleblower-Letter-DHS-USCIS_combined_signed.pdf": {
+"u": "https://web.archive.org/web/20261231194935/https://www.padilla.senate.gov/wp-content/uploads/09.13.26-Senate-Whistleblower-Letter-DHS-USCIS_combined_signed.pdf",
+"d": "2026-12-31"
+},
 "https://www.padilla.senate.gov/wp-content/uploads/26.05.18-Follow-Up-Letter-to-White-House-re-Kurt-Olsen-FINAL.pdf": {
 "u": "https://web.archive.org/web/20261231191247/https://www.padilla.senate.gov/wp-content/uploads/26.05.18-Follow-Up-Letter-to-White-House-re-Kurt-Olsen-FINAL.pdf",
 "d": "2026-12-31"
+},
+"https://www.padilla.senate.gov/wp-content/uploads/Padilla-Durbin-Whitehouse-AG-Blanche-Letter-re-Election-Interference-Manual-Follow-Up.pdf": {
+"u": "https://web.archive.org/web/202612171139/https://www.padilla.senate.gov/wp-content/uploads/Padilla-Durbin-Whitehouse-AG-Blanche-Letter-re-Election-Interference-Manual-Follow-Up.pdf",
+"d": "2026-12-17"
 },
 "https://www.reginfo.gov/public/do/PRAViewICR?ref_nbr=202501-0560-005": {
 "u": "https://web.archive.org/web/20261231192832/https://www.reginfo.gov/public/do/PRAViewICR?ref_nbr=202501-0560-005",
@@ -346,13 +514,33 @@
 "u": "https://web.archive.org/web/20261231184458/https://www.rules.senate.gov/news/majority-news/at-senate-rules-committee-hearing-ranking-member-klobuchar-calls-on-colleagues-to-restore-bipartisan-process-for-fec-nominations",
 "d": "2026-12-31"
 },
+"https://www.schmitt.senate.gov/wp-content/uploads/2026/07/07102026-Senate-Anti-Fraud-Task-Force-Letter.pdf": {
+"u": "https://web.archive.org/web/20261231200046/https://www.schmitt.senate.gov/wp-content/uploads/2026/07/07102026-Senate-Anti-Fraud-Task-Force-Letter.pdf",
+"d": "2026-12-31"
+},
 "https://www.sec.gov/news/press-release/2018-226": {
 "u": "https://web.archive.org/web/202612210451/https://www.sec.gov/news/press-release/2018-226",
 "d": "2026-12-21"
 },
+"https://www.supremecourt.gov/DocketPDF/24/24-1260/396427/20260217134927549_24-1260bsacUnitedStates.pdf": {
+"u": "https://web.archive.org/web/20261231200117/https://www.supremecourt.gov/DocketPDF/24/24-1260/396427/20260217134927549_24-1260bsacUnitedStates.pdf",
+"d": "2026-12-31"
+},
 "https://www.supremecourt.gov/about/biographies.aspx": {
 "u": "https://web.archive.org/web/202612232043/https://www.supremecourt.gov/about/biographies.aspx",
 "d": "2026-12-23"
+},
+"https://www.supremecourt.gov/docket/docketfiles/html/public/26a512.html": {
+"u": "https://web.archive.org/web/20261231193524/https://www.supremecourt.gov/docket/docketfiles/html/public/26a512.html",
+"d": "2026-12-31"
+},
+"https://www.supremecourt.gov/opinions/25pdf/24-1260_g3cn.pdf": {
+"u": "https://web.archive.org/web/202612211618/https://www.supremecourt.gov/opinions/25pdf/24-1260_g3cn.pdf",
+"d": "2026-12-21"
+},
+"https://www.transportation.gov/mission/dr-anne-byrd": {
+"u": "https://web.archive.org/web/20261231195752/https://www.transportation.gov/mission/dr-anne-byrd",
+"d": "2026-12-31"
 },
 "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-protects-the-executives-privileges-and-enhances-efficiencies-in-federal-contracting/": {
 "u": "https://web.archive.org/web/202612071516/https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-protects-the-executives-privileges-and-enhances-efficiencies-in-federal-contracting/",
@@ -398,6 +586,14 @@
 "u": "https://web.archive.org/web/202612021312/https://www.whitehouse.gov/wp-content/uploads/2025/07/2025-Annual-Report-to-Congress-on-White-House-Staff.pdf",
 "d": "2026-12-02"
 },
+"https://www.whitehouse.gov/wp-content/uploads/2026/06/2026.06.17-Letter-to-the-Honorable-Mike-Johnson_FY27-Budget-Amendments.pdf": {
+"u": "https://web.archive.org/web/20261231200313/https://www.whitehouse.gov/wp-content/uploads/2026/06/2026.06.17-Letter-to-the-Honorable-Mike-Johnson_FY27-Budget-Amendments.pdf",
+"d": "2026-12-31"
+},
+"https://www.whitehouse.gov/wp-content/uploads/2026/09/AG-Letter-S1-Signed.pdf": {
+"u": "https://web.archive.org/web/20261231195140/https://www.whitehouse.gov/wp-content/uploads/2026/09/AG-Letter-S1-Signed.pdf",
+"d": "2026-12-31"
+},
 "https://www.whitehouse.gov/wp-content/uploads/2026/09/September-Rescissions-Package-for-Speaker-Johnson_signed-9.25.26.pdf": {
 "u": "https://web.archive.org/web/202612221735/https://www.whitehouse.gov/wp-content/uploads/2026/09/September-Rescissions-Package-for-Speaker-Johnson_signed-9.25.26.pdf",
 "d": "2026-12-22"
@@ -433,6 +629,11 @@
 "last": "2026-12-31",
 "tries": 1
 },
+"https://docquery.fec.gov/cgi-bin/fecimg/?202609209908290848": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
 "https://docs.fcc.gov/public/attachments/DOC-427307A1.pdf": {
 "why": "error:no-request",
 "last": "2026-12-31",
@@ -450,6 +651,11 @@
 },
 "https://lda.gov/filings/public/filing/754d4955-8603-4e49-b13b-68a7efcbbbda/print/": {
 "why": "error:job-failed",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://litigationtaskforce.house.gov/sites/evo-subsites/litigationandresponse.house.gov/files/evo-media-document/amicus-brief-of-bipartisan-current-and-former-members-of-congress-filed_0.pdf": {
+"why": "error:too-many-daily-captures",
 "last": "2026-12-31",
 "tries": 1
 },
@@ -588,6 +794,11 @@
 "last": "2026-12-31",
 "tries": 0
 },
+"https://www.dhs.gov/news/2026/09/25/dhs-applauds-supreme-court-decision-permitting-citizenship-verification-voters": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
 "https://www.fcc.gov/us-contributions-sent-citel-pccii-wrc-27-0": {
 "why": "archive unreachable: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "last": "2026-12-31",
@@ -595,6 +806,16 @@
 },
 "https://www.federalregister.gov/d/2018-20203": {
 "why": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://www.federalregister.gov/d/2026-12005": {
+"why": "error:job-failed",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://www.federalregister.gov/d/2026-12808": {
+"why": "error:job-failed",
 "last": "2026-12-31",
 "tries": 1
 },
@@ -663,6 +884,11 @@
 "last": "2026-12-31",
 "tries": 1
 },
+"https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-condemns-unprecedented-move-to-block-international-observers-fro": {
+"why": "error:not-found",
+"last": "2026-12-31",
+"tries": 1
+},
 "https://www.gov.ca.gov/2026/10/31/governor-newsom-sends-letter-to-top-federal-judges-in-california-warning-of-potential-election-interference-by-trump-administration/": {
 "why": "HTTP Error 404: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 3.2 Final//EN\">\n<title>404 Not Found</ti",
 "last": "2026-12-31",
@@ -678,8 +904,33 @@
 "last": "2026-12-31",
 "tries": 0
 },
+"https://www.ic3.gov/CSA/2026/260826.pdf": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://www.ic3.gov/CSA/2026/261008-2.pdf": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
 "https://www.ic3.gov/CSA/2026/261113.pdf": {
 "why": "<urlopen error timed out>",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://www.ic3.gov/Home/Privacy": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://www.ic3.gov/PSA/2026/PSA261015-2": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://www.ic3.gov/PSA/2026/PSA261016": {
+"why": "error:no-request",
 "last": "2026-12-31",
 "tries": 1
 },
