@@ -26,7 +26,7 @@ strip:
   - {date: "Dec 18", label: "ODNI finishes the midterm assessment", mark: D, row: 25}
   - {date: "Dec 20", label: "Trump says the elections “are rigged”", mark: D, row: 27}
   - {date: "Dec 21", label: "Warner: systems “remained secure”", mark: D, row: 28}
-sections: ["What’s going on", "New on the record", "What the documents say", "What we presume", "The timeline", "The people", "The take", "Sources", "Corrections"]
+sections: ["What’s going on", "New on the record", "What the documents say", "What we presume", "The timeline", "The people", "The take", "Sources", "Additional repositories", "Corrections"]
 ---
 <section class="cf-sec" id="s1">
   <h2>What’s going on</h2>
@@ -244,7 +244,12 @@ sections: ["What’s going on", "New on the record", "What the documents say", "
   </ul>
 </section>
 
-<section class="cf-sec" id="s9">
+<section class="cf-sec srcs" id="s9">
+  <h2>Additional repositories</h2>
+  {% include cf_repositories.html %}
+</section>
+
+<section class="cf-sec" id="s10">
   <h2>Corrections to this file</h2>
   <ul class="corr-log">
     {%- for c in site.data.corrections %}{% if c.file == "CF-01" and c.where == "CF-01" %}

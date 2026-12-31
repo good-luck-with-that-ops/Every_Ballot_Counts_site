@@ -1,0 +1,7 @@
+{%- comment -%} Other projects this case file has drawn on (_data/repositories.yml). Used by CF-01 and cf_generated.html. {%- endcomment -%}
+<p>Other people are doing similar research, and we’d rather build on it than spend AI time repeating it. These are the projects we’ve used for this file. We may not agree with all of their positions, but we appreciate their dedication to democracy.</p>
+<ul>
+  {%- for r in site.data.repositories %}{% if r.files contains page.cf %}
+  <li><a href="{{ r.url }}" rel="noopener">{{ r.name }}</a>: {{ r.what }}</li>
+  {%- endif %}{% endfor %}
+</ul>

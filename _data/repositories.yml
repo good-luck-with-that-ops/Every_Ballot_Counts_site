@@ -1,0 +1,62 @@
+# Other projects' trackers and archives used in the case files. One entry per project; "files" lists the case files that have
+# drawn on it. A project goes on a file only when something in that file's record came from it.
+- name: Trump’s Truth
+  url: https://www.trumpstruth.org
+  what: every Truth Social post the president makes, including ones he later deletes, with video transcripts.
+  files: [CF-01, CF-04, CF-05]
+- name: CourtListener
+  url: https://www.courtlistener.com
+  what: federal court dockets and filings, free to read.
+  files: [CF-01, CF-02, CF-03, CF-04]
+- name: Democracy Docket
+  url: https://www.democracydocket.com/cases/
+  what: voting and election lawsuits, with the filings, plus daily reporting.
+  files: [CF-01, CF-04]
+- name: Just Security
+  url: https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/
+  what: a tracker of legal challenges to the administration’s actions, and a morning news roundup.
+  files: [CF-01]
+- name: Brennan Center for Justice
+  url: https://www.brennancenter.org/our-work/research-reports/tracker-justice-department-requests-voter-information
+  what: which states DOJ has asked for voter records, and how each one answered.
+  files: [CF-02, CF-03]
+- name: Civil Rights Litigation Clearinghouse
+  url: https://clearinghouse.net
+  what: plain summaries of civil rights cases, with the key documents.
+  files: [CF-02, CF-04]
+- name: Democracy Forward
+  url: https://democracyforward.org
+  what: government records it got through its own requests and lawsuits.
+  files: [CF-02, CF-04]
+- name: American Oversight
+  url: https://americanoversight.org
+  what: public records requests and the lawsuits that force the answers.
+  files: [CF-02]
+- name: Electronic Privacy Information Center (EPIC)
+  url: https://epic.org
+  what: records requests, comments and lawsuits over government databases.
+  files: [CF-02]
+- name: Citizens for Responsibility and Ethics in Washington (CREW)
+  url: https://www.citizensforethics.org
+  what: ethics complaints and released records, including DHS’s own privacy review of SAVE.
+  files: [CF-02, CF-03]
+- name: ProPublica’s DOGE tracker
+  url: https://projects.propublica.org/elon-musk-doge-tracker/
+  what: the people identified as working with DOGE, and the agencies each one is tied to.
+  files: [CF-02]
+- name: Immigration Policy Tracking Project
+  url: https://immpolicytracking.org
+  what: immigration policy changes, each with its source document.
+  files: [CF-02]
+- name: The American Presidency Project
+  url: https://www.presidency.ucsb.edu
+  what: a university library of presidential orders, remarks and posts.
+  files: [CF-04]
+- name: OpenOMB
+  url: https://openomb.org
+  what: the spending instructions OMB gives agencies, searchable.
+  files: [CF-05]
+- name: DysruptionHub
+  url: https://dysruptionhub.com/incidents/
+  what: a registry of cyber incidents that knocked out services in the U.S.
+  files: [CF-05]

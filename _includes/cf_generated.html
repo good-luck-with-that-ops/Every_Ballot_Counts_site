@@ -44,3 +44,8 @@ The written part comes from the Vault (MASTER/site/casefiles/<slug>.md); everyth
   <h2>Search the record</h2>
   <p><a class="btn" href="{{ '/record/timeline/?q=' | append: cf.search | relative_url }}">Timeline entries for “{{ cf.search }}”</a> <a class="quiet" href="{{ '/record/people/' | relative_url }}" style="margin-left:14px">The people map</a></p>
 </section>
+{%- assign n = n | plus: 1 %}
+<section class="cf-sec srcs" id="s{{ n }}">
+  <h2>Additional repositories</h2>
+  {% include cf_repositories.html %}
+</section>
