@@ -1,10 +1,42 @@
 {
 "updated": "2026-12-31",
-"count": 27,
+"count": 49,
 "copies": {
+"https://bsaefiling.fincen.gov": {
+"u": "https://web.archive.org/web/202612070723/https://bsaefiling.fincen.gov",
+"d": "2026-12-07"
+},
 "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf": {
 "u": "https://web.archive.org/web/202612101502/https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-09-raskin-to-patel-fbi-re-cyber-breaches.pdf",
 "d": "2026-12-10"
+},
+"https://homeland.house.gov/wp-content/uploads/2026/11/2026-11-18-HRG-Testimony-1.pdf": {
+"u": "https://web.archive.org/web/202612211448/https://homeland.house.gov/wp-content/uploads/2026/11/2026-11-18-HRG-Testimony-1.pdf",
+"d": "2026-12-21"
+},
+"https://modernskies.faa.gov/": {
+"u": "https://web.archive.org/web/20261231181628/https://modernskies.faa.gov/",
+"d": "2026-12-31"
+},
+"https://public-inspection.federalregister.gov/2026-23237.pdf": {
+"u": "https://web.archive.org/web/20261231185439/https://public-inspection.federalregister.gov/2026-23237.pdf",
+"d": "2026-12-31"
+},
+"https://public-inspection.federalregister.gov/2026-23317.pdf": {
+"u": "https://web.archive.org/web/20261231185106/https://public-inspection.federalregister.gov/2026-23317.pdf",
+"d": "2026-12-31"
+},
+"https://public-inspection.federalregister.gov/2026-23461.pdf": {
+"u": "https://web.archive.org/web/20261231185810/https://public-inspection.federalregister.gov/2026-23461.pdf",
+"d": "2026-12-31"
+},
+"https://public-inspection.federalregister.gov/2026-23591.pdf": {
+"u": "https://web.archive.org/web/20261231181159/https://public-inspection.federalregister.gov/2026-23591.pdf",
+"d": "2026-12-31"
+},
+"https://public-inspection.federalregister.gov/2026-23616.pdf": {
+"u": "https://web.archive.org/web/20261231181407/https://public-inspection.federalregister.gov/2026-23616.pdf",
+"d": "2026-12-31"
 },
 "https://public-inspection.federalregister.gov/2026-24209.pdf": {
 "u": "https://web.archive.org/web/20261231163941/https://public-inspection.federalregister.gov/2026-24209.pdf",
@@ -26,12 +58,24 @@
 "u": "https://web.archive.org/web/202612240532/https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law",
 "d": "2026-12-24"
 },
+"https://www.auditor.nc.gov/news/press-releases/2026/07/30/auditor-boliek-joins-southeast-fraud-enforcement-partnership-combat-fraud": {
+"u": "https://web.archive.org/web/20261231183938/https://www.auditor.nc.gov/news/press-releases/2026/07/30/auditor-boliek-joins-southeast-fraud-enforcement-partnership-combat-fraud",
+"d": "2026-12-31"
+},
 "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide": {
 "u": "https://web.archive.org/web/202612182204/https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
 "d": "2026-12-18"
 },
 "https://www.cisa.gov/sites/default/files/2026-09/Voter-Registration-Database-Threats-FINAL.pdf": {
 "u": "https://web.archive.org/web/20261231155928/https://www.cisa.gov/sites/default/files/2026-09/Voter-Registration-Database-Threats-FINAL.pdf",
+"d": "2026-12-31"
+},
+"https://www.cisa.gov/topics/industrial-control-systems/ci-fortify": {
+"u": "https://web.archive.org/web/20261231182728/https://www.cisa.gov/topics/industrial-control-systems/ci-fortify",
+"d": "2026-12-31"
+},
+"https://www.dhs.gov/news-releases/press-releases": {
+"u": "https://web.archive.org/web/202612311626/https://www.dhs.gov/news-releases/press-releases",
 "d": "2026-12-31"
 },
 "https://www.dhs.gov/sites/default/files/2023-12/1_b_%20Memo%20DOJ%20and%20DHS%20Approved_508c.pdf": {
@@ -54,12 +98,20 @@
 "u": "https://web.archive.org/web/20261231172605/https://unblock.federalregister.gov/",
 "d": "2026-12-31"
 },
+"https://www.federalregister.gov/documents/2026/10/23/2026-21695/privacy-act-of-1974-system-of-records": {
+"u": "https://web.archive.org/web/20261231175723/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
 "https://www.federalregister.gov/public-inspection/2026-26453/securing-the-united-states-bulk-power-system": {
 "u": "https://web.archive.org/web/20261231170736/https://unblock.federalregister.gov/",
 "d": "2026-12-31"
 },
 "https://www.fincen.gov/sites/default/files/100/MEXC-Extension-of-Effective-Date.pdf": {
 "u": "https://web.archive.org/web/202612310052/https://www.fincen.gov/sites/default/files/100/MEXC-Extension-of-Effective-Date.pdf",
+"d": "2026-12-31"
+},
+"https://www.gao.gov/products/gao-25-107030": {
+"u": "https://web.archive.org/web/20261231182327/https://www.gao.gov/products/gao-25-107030",
 "d": "2026-12-31"
 },
 "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24114.pdf": {
@@ -70,6 +122,10 @@
 "u": "https://web.archive.org/web/20261231171255/https://www.govinfo.gov/content/pkg/USCODE-2011-title18/html/USCODE-2011-title18-partI-chap29-sec592.htm",
 "d": "2026-12-31"
 },
+"https://www.gsa.gov/system/files/NPCD_letter.pdf": {
+"u": "https://web.archive.org/web/20261231182029/https://www.gsa.gov/system/files/NPCD_letter.pdf",
+"d": "2026-12-31"
+},
 "https://www.gsa.gov/system/files/SPE_letter.pdf": {
 "u": "https://web.archive.org/web/20261231164338/https://www.gsa.gov/system/files/SPE_letter.pdf",
 "d": "2026-12-31"
@@ -77,6 +133,10 @@
 "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme": {
 "u": "https://web.archive.org/web/202612171316/https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
 "d": "2026-12-17"
+},
+"https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation": {
+"u": "https://web.archive.org/web/202612240728/https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+"d": "2026-12-24"
 },
 "https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations": {
 "u": "https://web.archive.org/web/20261231163019/https://www.justice.gov/opa/pr/justice-department-challenges-california-laws-restricting-federal-law-enforcement-operations",
@@ -94,9 +154,29 @@
 "u": "https://web.archive.org/web/202612211801/https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
 "d": "2026-12-21"
 },
+"https://www.justice.gov/opa/pr/russian-national-indicted-acting-foreign-agent-russia-target-silicon-valley-technology-and": {
+"u": "https://web.archive.org/web/202612131027/https://www.justice.gov/opa/pr/russian-national-indicted-acting-foreign-agent-russia-target-silicon-valley-technology-and",
+"d": "2026-12-13"
+},
 "https://www.justice.gov/opa/pr/three-iranian-backed-operatives-indicted-their-roles-nearly-20-terrorist-attacks-and": {
 "u": "https://web.archive.org/web/202612191955/https://www.justice.gov/opa/pr/three-iranian-backed-operatives-indicted-their-roles-nearly-20-terrorist-attacks-and",
 "d": "2026-12-19"
+},
+"https://www.nsa.gov/": {
+"u": "https://web.archive.org/web/202612230811/https://www.nsa.gov/",
+"d": "2026-12-23"
+},
+"https://www.rules.senate.gov/news/majority-news/at-senate-rules-committee-hearing-ranking-member-klobuchar-calls-on-colleagues-to-restore-bipartisan-process-for-fec-nominations": {
+"u": "https://web.archive.org/web/20261231184458/https://www.rules.senate.gov/news/majority-news/at-senate-rules-committee-hearing-ranking-member-klobuchar-calls-on-colleagues-to-restore-bipartisan-process-for-fec-nominations",
+"d": "2026-12-31"
+},
+"https://www.sec.gov/news/press-release/2018-226": {
+"u": "https://web.archive.org/web/202612210451/https://www.sec.gov/news/press-release/2018-226",
+"d": "2026-12-21"
+},
+"https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-protects-the-executives-privileges-and-enhances-efficiencies-in-federal-contracting/": {
+"u": "https://web.archive.org/web/202612071516/https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-protects-the-executives-privileges-and-enhances-efficiencies-in-federal-contracting/",
+"d": "2026-12-07"
 },
 "https://www.whitehouse.gov/presidential-actions/2026/08/expanding-capabilities-to-combat-transnational-cyber-enabled-crime/": {
 "u": "https://web.archive.org/web/202612231608/https://www.whitehouse.gov/presidential-actions/2026/08/expanding-capabilities-to-combat-transnational-cyber-enabled-crime/",
@@ -106,9 +186,17 @@
 "u": "https://web.archive.org/web/202612200839/https://www.whitehouse.gov/presidential-actions/2026/09/streamlining-access-to-government-services-through-america-gov/",
 "d": "2026-12-20"
 },
+"https://www.whitehouse.gov/releases/2026/11/no-indication-of-a-cyberattack-dni-clayton-and-secretary-rubio-on-recent-tech-outages/": {
+"u": "https://web.archive.org/web/20261231183121/https://www.whitehouse.gov/releases/2026/11/no-indication-of-a-cyberattack-dni-clayton-and-secretary-rubio-on-recent-tech-outages/",
+"d": "2026-12-31"
+},
 "https://www.whitehouse.gov/transparency/": {
 "u": "https://web.archive.org/web/202612280835/https://www.whitehouse.gov/transparency/",
 "d": "2026-12-28"
+},
+"https://www.whitehouse.gov/wp-content/uploads/2026/09/September-Rescissions-Package-for-Speaker-Johnson_signed-9.25.26.pdf": {
+"u": "https://web.archive.org/web/202612221735/https://www.whitehouse.gov/wp-content/uploads/2026/09/September-Rescissions-Package-for-Speaker-Johnson_signed-9.25.26.pdf",
+"d": "2026-12-22"
 }
 },
 "failed": {
@@ -129,6 +217,11 @@
 },
 "https://democrats-judiciary.house.gov/media-center/press-releases/incoming-chair-raskin-tells-six-maga-fixers-to-preserve-records-of-interest-to-corruption-investigations": {
 "why": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://docs.fcc.gov/public/attachments/DOC-427307A1.pdf": {
+"why": "error:no-request",
 "last": "2026-12-31",
 "tries": 1
 },
@@ -159,6 +252,11 @@
 },
 "https://oig.justice.gov/news/doj-oig-initiates-evaluation-doj-office-professional-responsibility": {
 "why": "<urlopen error timed out>",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://oig.justice.gov/sites/default/files/reports/TMPC_non-508.pdf": {
+"why": "error:not-found",
 "last": "2026-12-31",
 "tries": 1
 },
@@ -252,6 +350,16 @@
 "last": "2026-12-31",
 "tries": 0
 },
+"https://www.dhs.gov/news": {
+"why": "archive unreachable: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+"last": "2026-12-31",
+"tries": 0
+},
+"https://www.fcc.gov/us-contributions-sent-citel-pccii-wrc-27-0": {
+"why": "archive unreachable: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+"last": "2026-12-31",
+"tries": 0
+},
 "https://www.federalregister.gov/d/2018-20203": {
 "why": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
 "last": "2026-12-31",
@@ -302,6 +410,11 @@
 "last": "2026-12-31",
 "tries": 1
 },
+"https://www.federalregister.gov/documents/2026/11/20/2026-23732/updates-and-amendments-to-the-civil-service-rules": {
+"why": "archive unreachable: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+"last": "2026-12-31",
+"tries": 0
+},
 "https://www.federalregister.gov/public-inspection/2026-26493/removal-of-designated-chinese-military-company": {
 "why": "archive unreachable: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "last": "2026-12-31",
@@ -321,6 +434,11 @@
 "why": "<urlopen error timed out>",
 "last": "2026-12-31",
 "tries": 1
+},
+"https://www.hsgac.senate.gov/hearings/nominations-16/": {
+"why": "archive unreachable: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+"last": "2026-12-31",
+"tries": 0
 },
 "https://www.ic3.gov/CSA/2026/261113.pdf": {
 "why": "<urlopen error timed out>",
