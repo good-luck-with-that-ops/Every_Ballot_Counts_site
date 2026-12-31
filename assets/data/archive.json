@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-31",
-"count": 150,
+"count": 202,
 "copies": {
 "https://abrc-usastaffing.opm.gov/hc/en-us/articles/45424491215379-New-Hire-Approval-Process-in-USA-Staffing": {
 "u": "https://web.archive.org/web/20261231190356/https://abrc-usastaffing.opm.gov/auth/v3/signin?brand_id=44148786479251&locale=en-us&return_to=https%3A%2F%2Fabrc-usastaffing.opm.gov%2Fhc%2Fen-us%2Farticles%2F45424491215379-New-Hire-Approval-Process-in-USA-Staffing&role=end_user",
@@ -54,9 +54,17 @@
 "u": "https://web.archive.org/web/20261231191008/https://dodcio.defense.gov/About/Bios/McCarthy/",
 "d": "2026-12-31"
 },
+"https://dos.fl.gov/communications/press-releases/2025/secretary-of-state-cord-byrd-announces-landmark-agreement-with-dhs-to-better-secure-elections/": {
+"u": "https://web.archive.org/web/202612140545/https://dos.fl.gov/communications/press-releases/2025/secretary-of-state-cord-byrd-announces-landmark-agreement-with-dhs-to-better-secure-elections/",
+"d": "2026-12-14"
+},
 "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/279035953FF344BC85258D860032F18F/%24FILE/Helberb%2C%20Jacob%20-%20Final%20EA%20Certification.pdf": {
 "u": "https://web.archive.org/web/202612080625/https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/279035953FF344BC85258D860032F18F/%24FILE/Helberb%2C%20Jacob%20-%20Final%20EA%20Certification.pdf",
 "d": "2026-12-08"
+},
+"https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1172B1A86AB0DFB485258E21002DDE72/$FILE/Eric-M-Ueland-2026-278ANNU.pdf": {
+"u": "https://web.archive.org/web/20261231203527/https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1172B1A86AB0DFB485258E21002DDE72/$FILE/Eric-M-Ueland-2026-278ANNU.pdf",
+"d": "2026-12-31"
 },
 "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/4912291F3F99219A85258C3A0031FA1C/$FILE/Landau%2C%20Christopher%20%20final278.pdf": {
 "u": "https://web.archive.org/web/20261231192242/https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/4912291F3F99219A85258C3A0031FA1C/$FILE/Landau%2C%20Christopher%20%20final278.pdf",
@@ -74,6 +82,14 @@
 "u": "https://web.archive.org/web/20261231191704/https://foia.blogs.archives.gov/2026/11/16/2026-2028-foia-advisory-committee-members-appointed/",
 "d": "2026-12-31"
 },
+"https://home.treasury.gov/news/press-releases/sb0394": {
+"u": "https://web.archive.org/web/20261231201626/https://home.treasury.gov/news/press-releases/sb0394",
+"d": "2026-12-31"
+},
+"https://homeland.house.gov/wp-content/uploads/2026/02/2026-02-24-HRG-Testimony.pdf": {
+"u": "https://web.archive.org/web/20261231201528/https://homeland.house.gov/wp-content/uploads/2026/02/2026-02-24-HRG-Testimony.pdf",
+"d": "2026-12-31"
+},
 "https://homeland.house.gov/wp-content/uploads/2026/11/2026-11-18-HRG-Testimony-1.pdf": {
 "u": "https://web.archive.org/web/202612211448/https://homeland.house.gov/wp-content/uploads/2026/11/2026-11-18-HRG-Testimony-1.pdf",
 "d": "2026-12-21"
@@ -86,8 +102,20 @@
 "u": "https://web.archive.org/web/20261231192119/https://lda.gov/filings/public/filing/1abc8d68-b2d0-4b71-84b1-bfa616448343/print/",
 "d": "2026-12-31"
 },
+"https://lda.gov/filings/public/filing/2a430403-11a5-40d4-8b33-04442ccc7b3c/print/": {
+"u": "https://web.archive.org/web/20261231202648/https://lda.gov/filings/public/filing/2a430403-11a5-40d4-8b33-04442ccc7b3c/print/",
+"d": "2026-12-31"
+},
 "https://lda.gov/filings/public/filing/98e1ab1b-e2c2-43fb-8cbe-1e10a8c28bab/print/": {
 "u": "https://web.archive.org/web/20261231195109/https://lda.gov/filings/public/filing/98e1ab1b-e2c2-43fb-8cbe-1e10a8c28bab/print/",
+"d": "2026-12-31"
+},
+"https://lda.gov/filings/public/filing/9a2d557b-8173-4f3b-8772-bf6ad8da0dd8/print/": {
+"u": "https://web.archive.org/web/20261231204114/https://lda.gov/filings/public/filing/9a2d557b-8173-4f3b-8772-bf6ad8da0dd8/print/",
+"d": "2026-12-31"
+},
+"https://lda.gov/filings/public/filing/a0d62d20-5b4e-43c9-b316-2686cc6949ec/print/": {
+"u": "https://web.archive.org/web/20261231202524/https://lda.gov/filings/public/filing/a0d62d20-5b4e-43c9-b316-2686cc6949ec/print/",
 "d": "2026-12-31"
 },
 "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/": {
@@ -106,9 +134,33 @@
 "u": "https://web.archive.org/web/20261231181628/https://modernskies.faa.gov/",
 "d": "2026-12-31"
 },
+"https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63a-4.pdf": {
+"u": "https://web.archive.org/web/202612152019/https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63a-4.pdf",
+"d": "2026-12-15"
+},
+"https://oag.ca.gov/system/files/attachments/press-docs/2026-01-09%20SNAP%20Data%20-%20Motion%20to%20Enforce%20or%20Expand%20Preliminary%20Injunction.pdf": {
+"u": "https://web.archive.org/web/20261231202725/https://oag.ca.gov/system/files/attachments/press-docs/2026-01-09%20SNAP%20Data%20-%20Motion%20to%20Enforce%20or%20Expand%20Preliminary%20Injunction.pdf",
+"d": "2026-12-31"
+},
+"https://oig.justice.gov/sites/default/files/reports/26-064.pdf": {
+"u": "https://web.archive.org/web/20261231200949/https://oig.justice.gov/sites/default/files/reports/26-064.pdf",
+"d": "2026-12-31"
+},
+"https://oig.usaid.gov/sites/default/files/2026-02/3-000-26-014-R.pdf": {
+"u": "https://web.archive.org/web/20261231203546/https://oig.usaid.gov/sites/default/files/2026-02/3-000-26-014-R.pdf",
+"d": "2026-12-31"
+},
+"https://oig.usaid.gov/sites/default/files/2026-05/USAID%20OIG%20Management%20Advisory%20-%20USAID%27s%20Interest%20Payments%20to%20Vendors%20in%20Calendar%20Year%202025%20%281U100226%29.pdf": {
+"u": "https://web.archive.org/web/20261231201023/https://oig.usaid.gov/sites/default/files/2026-05/USAID%20OIG%20Management%20Advisory%20-%20USAID%27s%20Interest%20Payments%20to%20Vendors%20in%20Calendar%20Year%202025%20%281U100226%29.pdf",
+"d": "2026-12-31"
+},
 "https://ottertailcounty.gov/notice-of-data-security-incident/": {
 "u": "https://web.archive.org/web/202612160418/https://ottertailcounty.gov/notice-of-data-security-incident/",
 "d": "2026-12-16"
+},
+"https://oversight.house.gov/wp-content/uploads/2026/01/Dieffenbach-PRAC-Written-Testimony.pdf": {
+"u": "https://web.archive.org/web/20261231202158/https://oversight.house.gov/wp-content/uploads/2026/01/Dieffenbach-PRAC-Written-Testimony.pdf",
+"d": "2026-12-31"
 },
 "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-demands-agencies-not-destroy-records": {
 "u": "https://web.archive.org/web/202612230638/https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-demands-agencies-not-destroy-records",
@@ -190,6 +242,14 @@
 "u": "https://web.archive.org/web/202612240532/https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law",
 "d": "2026-12-24"
 },
+"https://whitehouse.gov/presidential-actions/2026/03/ensuring-citizenship-verification-and-integrity-in-federal-elections/": {
+"u": "https://web.archive.org/web/202612231630/https://whitehouse.gov/presidential-actions/2026/03/ensuring-citizenship-verification-and-integrity-in-federal-elections/",
+"d": "2026-12-23"
+},
+"https://www.acquisition.gov/far/19.808-1": {
+"u": "https://web.archive.org/web/20261231203439/https://www.acquisition.gov/far/19.808-1",
+"d": "2026-12-31"
+},
 "https://www.af.mil/About-Us/Biographies/Display/Article/4385635/william-k-lane-iii": {
 "u": "https://web.archive.org/web/20261231191753/https://www.af.mil/About-Us/Biographies/Display/Article/4385635/william-k-lane-iii/",
 "d": "2026-12-31"
@@ -213,6 +273,10 @@
 "https://www.cisa.gov/defense-industrial-base-sector": {
 "u": "https://web.archive.org/web/202612042323/https://www.cisa.gov/defense-industrial-base-sector",
 "d": "2026-12-04"
+},
+"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk": {
+"u": "https://web.archive.org/web/202612171514/https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+"d": "2026-12-17"
 },
 "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide": {
 "u": "https://web.archive.org/web/202612182204/https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
@@ -262,6 +326,10 @@
 "u": "https://web.archive.org/web/20261231173140/https://www.dhs.gov/sites/default/files/2023-12/1_b_%20Memo%20DOJ%20and%20DHS%20Approved_508c.pdf",
 "d": "2026-12-31"
 },
+"https://www.eac.gov/sites/default/files/2025-08/Voter_List_Maintenance_Study_508.pdf": {
+"u": "https://web.archive.org/web/202612191450/https://www.eac.gov/sites/default/files/2025-08/Voter_List_Maintenance_Study_508.pdf",
+"d": "2026-12-19"
+},
 "https://www.eac.gov/sites/default/files/2026-02/BOA_Roster_for_Website_022426.pdf": {
 "u": "https://web.archive.org/web/20261231191547/https://www.eac.gov/sites/default/files/2026-02/BOA_Roster_for_Website_022426.pdf",
 "d": "2026-12-31"
@@ -272,6 +340,26 @@
 },
 "https://www.fbi.gov/news/stories/new-center-brings-agencies-together-to-detect-fraud-across-government-programs": {
 "u": "https://web.archive.org/web/20261231194839/https://www.fbi.gov/news/stories/new-center-brings-agencies-together-to-detect-fraud-across-government-programs",
+"d": "2026-12-31"
+},
+"https://www.fec.gov/data/disbursements/?committee_id=C00003418&recipient_name=DHILLON+LAW": {
+"u": "https://web.archive.org/web/20261231201548/https://www.fec.gov/data/disbursements/?committee_id=C00003418&recipient_name=DHILLON+LAW",
+"d": "2026-12-31"
+},
+"https://www.fec.gov/data/disbursements/?committee_id=C00762591&recipient_name=HABBA": {
+"u": "https://web.archive.org/web/20261231202440/https://www.fec.gov/data/disbursements/?committee_id=C00762591&recipient_name=HABBA",
+"d": "2026-12-31"
+},
+"https://www.fec.gov/resources/cms-content/documents/rnc-br-for-the-rnc-as-amicus-curiae-in-supp-of-petrs-08-28-2025.pdf": {
+"u": "https://web.archive.org/web/20261231203711/https://www.fec.gov/resources/cms-content/documents/rnc-br-for-the-rnc-as-amicus-curiae-in-supp-of-petrs-08-28-2025.pdf",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/d/2025-11463": {
+"u": "https://web.archive.org/web/20261231200657/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/d/2026-11227": {
+"u": "https://web.archive.org/web/20261231200909/https://unblock.federalregister.gov/",
 "d": "2026-12-31"
 },
 "https://www.federalregister.gov/d/2026-20321": {
@@ -306,6 +394,30 @@
 "u": "https://web.archive.org/web/20261231172605/https://unblock.federalregister.gov/",
 "d": "2026-12-31"
 },
+"https://www.federalregister.gov/documents/2025/08/27/2025-16412/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds": {
+"u": "https://web.archive.org/web/20261231203317/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/documents/2025/09/05/2025-16978/codification-of-certain-us-citizenship-and-immigration-services-law-enforcement-": {
+"u": "https://web.archive.org/web/20261231203904/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/documents/2025/11/12/2025-19849/privacy-act-of-1974-system-of-records": {
+"u": "https://web.archive.org/web/20261231202854/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/documents/2026/02/25/2026-03736": {
+"u": "https://web.archive.org/web/20261231201457/https://unblock.federalregister.gov/",
+"d": "2026-12-31"
+},
+"https://www.federalregister.gov/documents/2026/05/22/2026-10400/restoring-integrity-to-americas-financial-system": {
+"u": "https://web.archive.org/web/202612071453/https://www.federalregister.gov/documents/2026/05/22/2026-10400/restoring-integrity-to-americas-financial-system",
+"d": "2026-12-07"
+},
+"https://www.federalregister.gov/documents/2026/06/05/2026-11415/promoting-advanced-artificial-intelligence-innovation-and-security": {
+"u": "https://web.archive.org/web/202612150036/https://www.federalregister.gov/documents/2026/06/05/2026-11415/promoting-advanced-artificial-intelligence-innovation-and-security",
+"d": "2026-12-15"
+},
 "https://www.federalregister.gov/documents/2026/08/14/2026-16630/updates-and-amendments-to-the-civil-service-rules": {
 "u": "https://web.archive.org/web/20261231195709/https://unblock.federalregister.gov/",
 "d": "2026-12-31"
@@ -330,13 +442,25 @@
 "u": "https://web.archive.org/web/20261231170736/https://unblock.federalregister.gov/",
 "d": "2026-12-31"
 },
+"https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-fhfa-head-pulte-over-his-charitys-suspicious-donation-to-trump-connected-entity": {
+"u": "https://web.archive.org/web/20261231201059/https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-fhfa-head-pulte-over-his-charitys-suspicious-donation-to-trump-connected-entity/",
+"d": "2026-12-31"
+},
 "https://www.fincen.gov/news/news-releases/fincen-issues-alert-and-notice-support-new-fraud-prevention-measures-minnesota": {
 "u": "https://web.archive.org/web/20261231193215/https://www.fincen.gov/news/news-releases/fincen-issues-alert-and-notice-support-new-fraud-prevention-measures-minnesota",
+"d": "2026-12-31"
+},
+"https://www.fincen.gov/news/news-releases/fincen-issues-expanded-southwest-border-geographic-targeting-order": {
+"u": "https://web.archive.org/web/20261231201422/https://www.fincen.gov/news/news-releases/fincen-issues-expanded-southwest-border-geographic-targeting-order",
 "d": "2026-12-31"
 },
 "https://www.fincen.gov/sites/default/files/100/MEXC-Extension-of-Effective-Date.pdf": {
 "u": "https://web.archive.org/web/202612310052/https://www.fincen.gov/sites/default/files/100/MEXC-Extension-of-Effective-Date.pdf",
 "d": "2026-12-31"
+},
+"https://www.foreign.senate.gov/imo/media/doc/06242026%20CJS%20letter%20to%20Ueland%20and%20Lewin%20re%20FA%20Closeout..pdf": {
+"u": "https://web.archive.org/web/202612082137/https://www.foreign.senate.gov/imo/media/doc/06242026%20CJS%20letter%20to%20Ueland%20and%20Lewin%20re%20FA%20Closeout..pdf",
+"d": "2026-12-08"
 },
 "https://www.gao.gov/assets/gao-24-105738.pdf": {
 "u": "https://web.archive.org/web/20261231190528/https://www.gao.gov/assets/gao-24-105738.pdf",
@@ -358,13 +482,37 @@
 "u": "https://web.archive.org/web/20261231194956/https://www.govinfo.gov/content/pkg/CREC-2026-09-14/html/CREC-2026-09-14-pt1-PgS4641.htm",
 "d": "2026-12-31"
 },
+"https://www.govinfo.gov/content/pkg/DCPD-202500862/html/DCPD-202500862.htm": {
+"u": "https://web.archive.org/web/20261231203638/https://www.govinfo.gov/content/pkg/DCPD-202500862/html/DCPD-202500862.htm",
+"d": "2026-12-31"
+},
 "https://www.govinfo.gov/content/pkg/FR-2015-03-24/html/2015-06691.htm": {
 "u": "https://web.archive.org/web/20261231193701/https://www.govinfo.gov/content/pkg/FR-2015-03-24/html/2015-06691.htm",
+"d": "2026-12-31"
+},
+"https://www.govinfo.gov/content/pkg/FR-2025-10-31/html/2025-19735.htm": {
+"u": "https://web.archive.org/web/20261231203025/https://www.govinfo.gov/content/pkg/FR-2025-10-31/html/2025-19735.htm",
+"d": "2026-12-31"
+},
+"https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01843.htm": {
+"u": "https://web.archive.org/web/20261231201707/https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01843.htm",
+"d": "2026-12-31"
+},
+"https://www.govinfo.gov/content/pkg/FR-2026-02-03/html/2026-02250.htm": {
+"u": "https://web.archive.org/web/202612231322/https://www.govinfo.gov/content/pkg/FR-2026-02-03/html/2026-02250.htm",
+"d": "2026-12-23"
+},
+"https://www.govinfo.gov/content/pkg/FR-2026-04-03/html/2026-06601.htm": {
+"u": "https://web.archive.org/web/20261231201309/https://www.govinfo.gov/content/pkg/FR-2026-04-03/html/2026-06601.htm",
 "d": "2026-12-31"
 },
 "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24114.pdf": {
 "u": "https://web.archive.org/web/20261231162919/https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-24114.pdf",
 "d": "2026-12-31"
+},
+"https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm": {
+"u": "https://web.archive.org/web/202612250552/https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+"d": "2026-12-25"
 },
 "https://www.govinfo.gov/content/pkg/USCODE-2011-title18/html/USCODE-2011-title18-partI-chap29-sec592.htm": {
 "u": "https://web.archive.org/web/20261231171255/https://www.govinfo.gov/content/pkg/USCODE-2011-title18/html/USCODE-2011-title18-partI-chap29-sec592.htm",
@@ -398,9 +546,17 @@
 "u": "https://web.archive.org/web/20261231190059/https://www.irs.gov/compliance/criminal-investigation/ednc-forms-taxpayer-fraud-task-force-tf2-harnessing-combined-talents-of-federal-partners-to-combat-fraud-against-the-government",
 "d": "2026-12-31"
 },
+"https://www.justice.gov/ag/media/1435311/dl": {
+"u": "https://web.archive.org/web/20261231201257/https://www.justice.gov/ag/media/1435311/dl",
+"d": "2026-12-31"
+},
 "https://www.justice.gov/crt/about-federal-observers-and-election-monitoring": {
 "u": "https://web.archive.org/web/202612182353/https://www.justice.gov/crt/about-federal-observers-and-election-monitoring",
 "d": "2026-12-18"
+},
+"https://www.justice.gov/olc/media/1421576/dl": {
+"u": "https://web.archive.org/web/20261231202505/https://www.justice.gov/olc/media/1421576/dl",
+"d": "2026-12-31"
 },
 "https://www.justice.gov/olc/media/1440346/dl": {
 "u": "https://web.archive.org/web/20261231191057/https://www.justice.gov/olc/media/1440346/dl",
@@ -433,6 +589,10 @@
 "https://www.justice.gov/opa/pr/doj-monitor-elections-all-50-states-first-time": {
 "u": "https://web.archive.org/web/202612241417/https://www.justice.gov/opa/pr/doj-monitor-elections-all-50-states-first-time",
 "d": "2026-12-24"
+},
+"https://www.justice.gov/opa/pr/fraud-division-announces-federal-state-partnership-ohio-prosecute-fraud": {
+"u": "https://web.archive.org/web/20261231200852/https://www.justice.gov/opa/pr/fraud-division-announces-federal-state-partnership-ohio-prosecute-fraud",
+"d": "2026-12-31"
 },
 "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation": {
 "u": "https://web.archive.org/web/202612240728/https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
@@ -486,6 +646,14 @@
 "u": "https://web.archive.org/web/202612191955/https://www.justice.gov/opa/pr/three-iranian-backed-operatives-indicted-their-roles-nearly-20-terrorist-attacks-and",
 "d": "2026-12-19"
 },
+"https://www.justice.gov/opa/pr/united-states-unseals-superseding-indictment-charging-raul-castro-and-five-castro-regime-co": {
+"u": "https://web.archive.org/web/202612231101/https://www.justice.gov/opa/pr/united-states-unseals-superseding-indictment-charging-raul-castro-and-five-castro-regime-co",
+"d": "2026-12-23"
+},
+"https://www.mass.gov/news/ag-campbell-secretary-galvin-applaud-courts-dismissal-of-dojs-lawsuit-demanding-massachusetts-voter-data": {
+"u": "https://web.archive.org/web/20261231201131/https://www.mass.gov/news/ag-campbell-secretary-galvin-applaud-courts-dismissal-of-dojs-lawsuit-demanding-massachusetts-voter-data",
+"d": "2026-12-31"
+},
 "https://www.nsa.gov/": {
 "u": "https://web.archive.org/web/202612230811/https://www.nsa.gov/",
 "d": "2026-12-23"
@@ -493,6 +661,10 @@
 "https://www.odni.gov/14064/pr-12-26/": {
 "u": "https://web.archive.org/web/202612240341/https://www.odni.gov/14064/pr-12-26/",
 "d": "2026-12-24"
+},
+"https://www.oge.gov/Web/OGE.nsf/News%20Releases/AFDB5C8D408AF29885258CF2005F1D08": {
+"u": "https://web.archive.org/web/20261231203606/https://www.oge.gov/Web/OGE.nsf/News%20Releases/AFDB5C8D408AF29885258CF2005F1D08",
+"d": "2026-12-31"
 },
 "https://www.padilla.senate.gov/wp-content/uploads/09.13.26-Senate-Whistleblower-Letter-DHS-USCIS_combined_signed.pdf": {
 "u": "https://web.archive.org/web/20261231194935/https://www.padilla.senate.gov/wp-content/uploads/09.13.26-Senate-Whistleblower-Letter-DHS-USCIS_combined_signed.pdf",
@@ -506,6 +678,10 @@
 "u": "https://web.archive.org/web/202612171139/https://www.padilla.senate.gov/wp-content/uploads/Padilla-Durbin-Whitehouse-AG-Blanche-Letter-re-Election-Interference-Manual-Follow-Up.pdf",
 "d": "2026-12-17"
 },
+"https://www.pandemicoversight.gov/blueprint-for-enhanced-program-integrity": {
+"u": "https://web.archive.org/web/202612091020/https://www.pandemicoversight.gov/blueprint-for-enhanced-program-integrity",
+"d": "2026-12-09"
+},
 "https://www.reginfo.gov/public/do/PRAViewICR?ref_nbr=202501-0560-005": {
 "u": "https://web.archive.org/web/20261231192832/https://www.reginfo.gov/public/do/PRAViewICR?ref_nbr=202501-0560-005",
 "d": "2026-12-31"
@@ -517,6 +693,14 @@
 "https://www.schmitt.senate.gov/wp-content/uploads/2026/07/07102026-Senate-Anti-Fraud-Task-Force-Letter.pdf": {
 "u": "https://web.archive.org/web/20261231200046/https://www.schmitt.senate.gov/wp-content/uploads/2026/07/07102026-Senate-Anti-Fraud-Task-Force-Letter.pdf",
 "d": "2026-12-31"
+},
+"https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/a10-kexhibit21cy25xq4.htm": {
+"u": "https://web.archive.org/web/202612051406/https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/a10-kexhibit21cy25xq4.htm",
+"d": "2026-12-05"
+},
+"https://www.sec.gov/Archives/edgar/data/202058/000020205826000087/hrs-20261002.htm": {
+"u": "https://web.archive.org/web/202612222200/https://www.sec.gov/Archives/edgar/data/202058/000020205826000087/hrs-20261002.htm",
+"d": "2026-12-22"
 },
 "https://www.sec.gov/news/press-release/2018-226": {
 "u": "https://web.archive.org/web/202612210451/https://www.sec.gov/news/press-release/2018-226",
@@ -534,6 +718,10 @@
 "u": "https://web.archive.org/web/20261231193524/https://www.supremecourt.gov/docket/docketfiles/html/public/26a512.html",
 "d": "2026-12-31"
 },
+"https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf": {
+"u": "https://web.archive.org/web/202612221734/https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf",
+"d": "2026-12-22"
+},
 "https://www.supremecourt.gov/opinions/25pdf/24-1260_g3cn.pdf": {
 "u": "https://web.archive.org/web/202612211618/https://www.supremecourt.gov/opinions/25pdf/24-1260_g3cn.pdf",
 "d": "2026-12-21"
@@ -542,12 +730,28 @@
 "u": "https://web.archive.org/web/20261231195752/https://www.transportation.gov/mission/dr-anne-byrd",
 "d": "2026-12-31"
 },
+"https://www.usda.gov/about-usda/news/press-releases/2026/01/22/usda-launches-new-online-portal-reporting-foreign-owned-agricultural-land-transactions": {
+"u": "https://web.archive.org/web/20261231201920/https://www.usda.gov/about-usda/news/press-releases/2026/01/22/usda-launches-new-online-portal-reporting-foreign-owned-agricultural-land-transactions",
+"d": "2026-12-31"
+},
+"https://www.usda.gov/sites/default/files/documents/farm-security-nat-sec.pdf": {
+"u": "https://web.archive.org/web/202612062008/https://www.usda.gov/sites/default/files/documents/farm-security-nat-sec.pdf",
+"d": "2026-12-06"
+},
 "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-protects-the-executives-privileges-and-enhances-efficiencies-in-federal-contracting/": {
 "u": "https://web.archive.org/web/202612071516/https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-protects-the-executives-privileges-and-enhances-efficiencies-in-federal-contracting/",
 "d": "2026-12-07"
 },
 "https://www.whitehouse.gov/presidential-actions/": {
 "u": "https://web.archive.org/web/202612241055/https://www.whitehouse.gov/presidential-actions/",
+"d": "2026-12-24"
+},
+"https://www.whitehouse.gov/presidential-actions/2025/09/countering-domestic-terrorism-and-organized-political-violence/": {
+"u": "https://web.archive.org/web/202612311935/https://www.whitehouse.gov/presidential-actions/2025/09/countering-domestic-terrorism-and-organized-political-violence/",
+"d": "2026-12-31"
+},
+"https://www.whitehouse.gov/presidential-actions/2026/03/establishing-the-task-force-to-eliminate-fraud/": {
+"u": "https://web.archive.org/web/202612240437/https://www.whitehouse.gov/presidential-actions/2026/03/establishing-the-task-force-to-eliminate-fraud/",
 "d": "2026-12-24"
 },
 "https://www.whitehouse.gov/presidential-actions/2026/08/expanding-capabilities-to-combat-transnational-cyber-enabled-crime/": {
@@ -585,6 +789,10 @@
 "https://www.whitehouse.gov/wp-content/uploads/2025/07/2025-Annual-Report-to-Congress-on-White-House-Staff.pdf": {
 "u": "https://web.archive.org/web/202612021312/https://www.whitehouse.gov/wp-content/uploads/2025/07/2025-Annual-Report-to-Congress-on-White-House-Staff.pdf",
 "d": "2026-12-02"
+},
+"https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf": {
+"u": "https://web.archive.org/web/202612230742/https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+"d": "2026-12-23"
 },
 "https://www.whitehouse.gov/wp-content/uploads/2026/06/2026.06.17-Letter-to-the-Honorable-Mike-Johnson_FY27-Budget-Amendments.pdf": {
 "u": "https://web.archive.org/web/20261231200313/https://www.whitehouse.gov/wp-content/uploads/2026/06/2026.06.17-Letter-to-the-Honorable-Mike-Johnson_FY27-Budget-Amendments.pdf",
@@ -624,7 +832,17 @@
 "last": "2026-12-31",
 "tries": 1
 },
+"https://docquery.fec.gov/cgi-bin/fecimg/?202604159862620182": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
 "https://docquery.fec.gov/cgi-bin/fecimg/?202604209866594375": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://docquery.fec.gov/cgi-bin/fecimg/?202607159890086715": {
 "why": "error:no-request",
 "last": "2026-12-31",
 "tries": 1
@@ -634,7 +852,27 @@
 "last": "2026-12-31",
 "tries": 1
 },
+"https://docs.fcc.gov/public/attachments/DOC-418326A1.pdf": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
 "https://docs.fcc.gov/public/attachments/DOC-427307A1.pdf": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://docs.fcc.gov/public/attachments/FCC-25-71A1.txt": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://docs.fcc.gov/public/attachments/FCC-26-2A1.txt": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://docs.fcc.gov/public/attachments/FCC-26-2A2.txt": {
 "why": "error:no-request",
 "last": "2026-12-31",
 "tries": 1
@@ -979,6 +1217,11 @@
 "last": "2026-12-31",
 "tries": 1
 },
+"https://www.pandemicoversight.gov/sites/default/files/2026-06/report-to-congress-october-2025-march-2026.pdf": {
+"why": "error:no-request",
+"last": "2026-12-31",
+"tries": 1
+},
 "https://www.ronjohnson.senate.gov/2026/11/12/chairman-johnson-releases-statement-on-ongoing-investigation-into-election-integrity-concerns-in-alaska-senate-race/": {
 "why": "archive unreachable: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "last": "2026-12-31",
@@ -1006,6 +1249,11 @@
 },
 "https://www.warner.senate.gov/newsroom/press-releases/warner-himes-push-for-transparency-on-election-security/": {
 "why": "<urlopen error timed out>",
+"last": "2026-12-31",
+"tries": 1
+},
+"https://www.whitehouse.gov/briefings-statements/2025/08/the-office-of-federal-procurement-policy-launches-landmark-update-to-far-ushering-in-a-new-era-for-commercial-buying/": {
+"why": "error:job-failed",
 "last": "2026-12-31",
 "tries": 1
 },
