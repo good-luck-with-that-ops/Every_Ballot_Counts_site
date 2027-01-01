@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-31",
-"count": 303,
+"updated": "2027-01-01",
+"count": 309,
 "copies": {
 "https://abrc-usastaffing.opm.gov/hc/en-us/articles/45424491215379-New-Hire-Approval-Process-in-USA-Staffing": {
 "u": "https://web.archive.org/web/20261231190356/https://abrc-usastaffing.opm.gov/auth/v3/signin?brand_id=44148786479251&locale=en-us&return_to=https%3A%2F%2Fabrc-usastaffing.opm.gov%2Fhc%2Fen-us%2Farticles%2F45424491215379-New-Hire-Approval-Process-in-USA-Staffing&role=end_user",
@@ -49,6 +49,10 @@
 "https://democrats-homeland.house.gov/news/correspondence/thompson-demands-dhs-comply-with-all-document-preservation-requirements": {
 "u": "https://web.archive.org/web/202612081835/https://democrats-homeland.house.gov/news/correspondence/thompson-demands-dhs-comply-with-all-document-preservation-requirements",
 "d": "2026-12-08"
+},
+"https://democrats-intelligence.house.gov/uploadedfiles/7.2.26_hpsci_minority_letter_to_acting_dni___elections.pdf": {
+"u": "https://web.archive.org/web/20270101173638/https://democrats-intelligence.house.gov/uploadedfiles/7.2.26_hpsci_minority_letter_to_acting_dni___elections.pdf",
+"d": "2027-01-01"
 },
 "https://democrats-judiciary.house.gov/media-center/press-releases/incoming-chair-raskin-tells-six-maga-fixers-to-preserve-records-of-interest-to-corruption-investigations": {
 "u": "https://web.archive.org/web/202612242138/https://democrats-judiciary.house.gov/media-center/press-releases/incoming-chair-raskin-tells-six-maga-fixers-to-preserve-records-of-interest-to-corruption-investigations",
@@ -306,6 +310,10 @@
 "u": "https://web.archive.org/web/20261231181407/https://public-inspection.federalregister.gov/2026-23616.pdf",
 "d": "2026-12-31"
 },
+"https://public-inspection.federalregister.gov/2026-23787.pdf": {
+"u": "https://web.archive.org/web/20270101173917/https://public-inspection.federalregister.gov/2026-23787.pdf",
+"d": "2027-01-01"
+},
 "https://public-inspection.federalregister.gov/2026-23931.pdf": {
 "u": "https://web.archive.org/web/20261231212004/https://public-inspection.federalregister.gov/2026-23931.pdf",
 "d": "2026-12-31"
@@ -322,6 +330,10 @@
 "u": "https://web.archive.org/web/20261231212643/https://public-inspection.federalregister.gov/2026-24041.pdf",
 "d": "2026-12-31"
 },
+"https://public-inspection.federalregister.gov/2026-24143.pdf": {
+"u": "https://web.archive.org/web/20270101173931/https://public-inspection.federalregister.gov/2026-24143.pdf",
+"d": "2027-01-01"
+},
 "https://public-inspection.federalregister.gov/2026-24209.pdf": {
 "u": "https://web.archive.org/web/20261231163941/https://public-inspection.federalregister.gov/2026-24209.pdf",
 "d": "2026-12-31"
@@ -337,6 +349,10 @@
 "https://public-inspection.federalregister.gov/2026-24243.pdf": {
 "u": "https://web.archive.org/web/20261231175532/https://public-inspection.federalregister.gov/2026-24243.pdf",
 "d": "2026-12-31"
+},
+"https://public-inspection.federalregister.gov/2026-24266.pdf": {
+"u": "https://web.archive.org/web/20270101173859/https://public-inspection.federalregister.gov/2026-24266.pdf",
+"d": "2027-01-01"
 },
 "https://resources.data.gov": {
 "u": "https://web.archive.org/web/202612230831/https://resources.data.gov",
@@ -710,6 +726,10 @@
 "u": "https://web.archive.org/web/20261231201422/https://www.fincen.gov/news/news-releases/fincen-issues-expanded-southwest-border-geographic-targeting-order",
 "d": "2026-12-31"
 },
+"https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf": {
+"u": "https://web.archive.org/web/20270101173842/https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf",
+"d": "2027-01-01"
+},
 "https://www.fincen.gov/sites/default/files/100/MEXC-Extension-of-Effective-Date.pdf": {
 "u": "https://web.archive.org/web/202612310052/https://www.fincen.gov/sites/default/files/100/MEXC-Extension-of-Effective-Date.pdf",
 "d": "2026-12-31"
@@ -797,6 +817,10 @@
 "https://www.govinfo.gov/content/pkg/USCODE-2011-title18/html/USCODE-2011-title18-partI-chap29-sec592.htm": {
 "u": "https://web.archive.org/web/20261231171255/https://www.govinfo.gov/content/pkg/USCODE-2011-title18/html/USCODE-2011-title18-partI-chap29-sec592.htm",
 "d": "2026-12-31"
+},
+"https://www.govinfo.gov/content/pkg/USCODE-2023-title44/html/USCODE-2023-title44-chap35-subchapII.htm": {
+"u": "https://web.archive.org/web/20270101173658/https://www.govinfo.gov/content/pkg/USCODE-2023-title44/html/USCODE-2023-title44-chap35-subchapII.htm",
+"d": "2027-01-01"
 },
 "https://www.gsa.gov/about-us/newsroom/news-releases/stephen-ehikian-appointed-acting-administrator-and-deputy-administrator-of-gsa-01222025": {
 "u": "https://web.archive.org/web/20261231205912/https://www.gsa.gov/about-gsa/newsroom/news-releases/stephen-ehikian-appointed-acting-administrator-and-deputy-administrator-of-gsa-01222025",
@@ -1216,11 +1240,6 @@
 }
 },
 "failed": {
-"https://democrats-intelligence.house.gov/uploadedfiles/7.2.26_hpsci_minority_letter_to_acting_dni___elections.pdf": {
-"why": "error:too-many-daily-captures",
-"last": "2026-12-31",
-"tries": 2
-},
 "https://docquery.fec.gov/cgi-bin/fecimg/?202507319779726484": {
 "why": "error:no-request",
 "last": "2026-12-31",
@@ -1288,8 +1307,8 @@
 },
 "https://docs.fcc.gov/public/attachments/DOC-427307A1.pdf": {
 "why": "error:no-request",
-"last": "2026-12-31",
-"tries": 1
+"last": "2027-01-01",
+"tries": 2
 },
 "https://docs.fcc.gov/public/attachments/FCC-25-71A1.txt": {
 "why": "error:no-request",
@@ -1323,33 +1342,18 @@
 },
 "https://oig.justice.gov/sites/default/files/reports/TMPC_non-508.pdf": {
 "why": "error:not-found",
-"last": "2026-12-31",
-"tries": 1
+"last": "2027-01-01",
+"tries": 2
 },
 "https://portal.ct.gov/sots/press-releases/2026-press-releases/statement-from-secretary-thomas-on-misinformation-circulating-about-the-date-of-election-day": {
 "why": "error:no-request",
 "last": "2026-12-31",
 "tries": 1
 },
-"https://public-inspection.federalregister.gov/2026-23787.pdf": {
-"why": "error:too-many-daily-captures",
-"last": "2026-12-31",
-"tries": 2
-},
-"https://public-inspection.federalregister.gov/2026-24143.pdf": {
-"why": "error:too-many-daily-captures",
-"last": "2026-12-31",
-"tries": 1
-},
-"https://public-inspection.federalregister.gov/2026-24266.pdf": {
-"why": "error:too-many-daily-captures",
-"last": "2026-12-31",
-"tries": 2
-},
 "https://sos.ga.gov/page/about-state-election-board": {
 "why": "error:not-found",
-"last": "2026-12-31",
-"tries": 1
+"last": "2027-01-01",
+"tries": 2
 },
 "https://trumpwhitehouse.archives.gov/wp-content/uploads/2018/09/2018-09-20_WH_National-Cyber-Strategy.pdf": {
 "why": "error:not-found",
@@ -1386,11 +1390,6 @@
 "last": "2026-12-31",
 "tries": 1
 },
-"https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf": {
-"why": "error:too-many-daily-captures",
-"last": "2026-12-31",
-"tries": 2
-},
 "https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-condemns-unprecedented-move-to-block-international-observers-fro": {
 "why": "error:not-found",
 "last": "2026-12-31",
@@ -1405,11 +1404,6 @@
 "why": "HTTP Error 404: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 3.2 Final//EN\">\n<title>404 Not Found</ti",
 "last": "2026-12-31",
 "tries": 1
-},
-"https://www.govinfo.gov/content/pkg/USCODE-2023-title44/html/USCODE-2023-title44-chap35-subchapII.htm": {
-"why": "error:job-failed",
-"last": "2026-12-31",
-"tries": 2
 },
 "https://www.ic3.gov/CSA/2026/260826.pdf": {
 "why": "error:no-request",
@@ -1443,13 +1437,13 @@
 },
 "https://www.judiciary.senate.gov/download/03/23/2026/2026-03-24_testimony_chamberlainpdf?download=1": {
 "why": "error:not-found",
-"last": "2026-12-31",
-"tries": 1
+"last": "2027-01-01",
+"tries": 2
 },
 "https://www.judiciary.senate.gov/download/edlow-sjq?download=1": {
 "why": "error:not-found",
-"last": "2026-12-31",
-"tries": 1
+"last": "2027-01-01",
+"tries": 2
 },
 "https://www.pandemicoversight.gov/sites/default/files/2026-06/report-to-congress-october-2025-march-2026.pdf": {
 "why": "error:no-request",
